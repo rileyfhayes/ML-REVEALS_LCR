@@ -1,0 +1,11 @@
+﻿ForestTypeCode,ForestType,Needle_Broad,Evergreen_Deciduous,Notes
+1,balsamFir,Needleleaf,Evergreen,NA
+2,blackSpruce,Needleleaf,Evergreen,NA
+3,douglasFir,Needleleaf,Evergreen,NA
+4,jackPine,Needleleaf,Evergreen,NA
+5,lodgepolePine,Needleleaf,Evergreen,NA
+6,ponderosaPine,Needleleaf,Evergreen,NA
+7,broadleaf,Broadleaf,Deciduous,NA
+8,otherConiferous,Needleleaf,Evergreen,NA
+9,tamarack,Needleleaf,Deciduous,NA
+10,whiteRedPine,Needleleaf,Evergreen,NA

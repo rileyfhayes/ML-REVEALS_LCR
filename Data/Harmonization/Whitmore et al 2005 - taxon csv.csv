@@ -1,0 +1,135 @@
+﻿ID,Whitemore_Table1,condensed
+1, Abies,abies
+2, Acer negundo,acer
+3, Acer pensylvanicum,acer
+4, Acer rubrum,acer
+5, Acer saccharinum,acer
+6, Acer saccharum,acer
+7, Acer,acer
+8, Alnus crispa,alnus
+9, Alnus rubra,alnus
+10, Alnus rugosa,alnus
+11, Alnus undifferentiated,alnus
+12, Ambrosia,ambrosia
+13, Amorpha,amorpha
+14, Anacardiaceae,anacardiaceae
+15, Apiaceae,apiaceae
+16, Aquifoliaceae,aquifoliaceae
+17, Arceuthobium,arceuthobium
+18, Arecaceae,arecaceae
+19, Armeria,armeria
+20, Artemisia,artemisia
+21, Asteraceae,asteraceae
+22, Asteraceae subf.  Cichorioideae,asteraceae
+23, Betula,betula
+24, Boraginaceae,boraginaceae
+25, Botrychium,botrychium
+26, Brassicaceae,brassicaceae
+27, Cactaceae,cactaceae
+28, Campanulaceae,campanulaceae
+29, Caprifoliaceae,caprifoliaceae
+30, Carya,carya
+31, Caryophyllaceae,caryophyllaceae
+32, Castanea,castanea
+33, Ceanothus,ceanothus
+34, Celtis,celtis
+35, Cephalanthus,cephalanthus
+36, Cercocarpus,cercocarpus
+37, Chenopodiaceae/Amaranthaceae,chenopodiaceae_amaranthaceae
+38, Chrysolepis/Lithocarpus,chrysolepis_lithocarpus
+39, Cornus,cornus
+40, Corylus,corylus
+41, Cupressaceae,cupressaceae
+42, Cyperaceae,cyperaceae
+43, Dodecatheon,dodecatheon
+44, Dryas,dryas
+45, Elaeagnaceae,elaeagnaceae
+46, Ephedra,ephedra
+47, Equisetum,equisetum
+48, Ericaceae Chamadaphne/Ledum,ericaceae
+49, Ericaceae Vaccinium,ericaceae
+50, Ericaceae undifferentiated,ericaceae
+51, Ericales,ericales
+52, Eriogonum,eriogonum
+53, Euphorbiaceae,euphorbiaceae
+54, Fabaceae,fabaceae
+55, Fagus,fagus
+56, Fraxinus nigra,fraxinus
+57, Fraxinus pennsylvanica/americana,fraxinus
+58, Fraxinus undifferentiated,fraxinus
+59, Iva,iva
+60, Juglans cinerea,juglans
+61, Juglans nigra,juglans
+62, Juglans undifferentiated,juglans
+63, Koenigia islandica,koenigia
+64, Lamiaceae,lamiaceae
+65, Larix/Pseudotsuga,larix_pseudotsuga
+66, Larrea,larrea
+67, Liliaceae,liliaceae
+68, Liquidambar,liquidambar
+69, Liriodendron,liriodendron
+70, Lycopodium annotinum,lycopodium
+71, Lycopodium clavatum,lycopodium
+72, Lycopodium complanatum,lycopodium
+73, Lycopodium selago,lycopodium
+74, Lycopodium undifferentiated,lycopodium
+75, Magnoliaceae,magnoliaceae
+76, Malvaceae,malvaceae
+77, Moraceae,moraceae
+78, Myricaceae,myricaceae
+79, Nyssa,nyssa
+80, Onagraceae,onagraceae
+81, Osmundaceae,osmundaceae
+82, Ostrya/Carpinus,ostrya_carpinus
+83, Oxyria,rumex_oxyria
+84, Papaveraceae,papaveraceae
+85, Pedicularis,pedicularis
+86, Picea glauca,picea
+87, Picea mariana,picea
+88, Picea undifferentiated,picea
+89, Pinus Diploxylon,pinus
+90, Pinus Haploxylon,pinus
+91, Pinus undifferentiated,pinus
+92, Plantaginaceae,plantaginaceae
+93, Platanus,platanus
+94, Poaceae,poaceae
+95, Polemoniaceae,polemoniaceae
+96, Polygonaceae,polygonaceae
+97, Polygonum bistortoides,polygonaceae
+98, Polygonum undifferentiated,polygonaceae
+99, Polygonum viviparum,polygonaceae
+100, Polypodiaceae,polypodiaceae
+101, Populus,populus
+102, Potentilla,potentilla
+103, Prosopis,prosopis
+104, Pteridium,pteridium
+105, Quercus,quercus
+106, Ranunculaceae,ranunculaceae
+107, Rhamnaceae/Vitaceae,rhamnaceae_vitaceae
+108, Rosaceae,rosaceae
+109, Rubiaceae,rubiaceae
+110, Rubus,rubus
+111, Rumex,rumex_oxyria
+112, Rumex/Oxyria,rumex_oxyria
+113, Salix,salix
+114, Sanguisorba,sanguisorba
+115, Sarcobatus,sarcobatus
+116, Saxifraga cernua,saxifragaceae
+117, Saxifraga hieracifolia,saxifragaceae
+118, Saxifraga oppositifolia,saxifragaceae
+119, Saxifraga tricuspidata,saxifragaceae
+120, Saxifragaceae,saxifragaceae
+121, Scrophulariaceae,scrophulariaceae
+122, Selaginella,selaginella
+123, Shepherdia canadensis,shepherdia
+124, Sphagnum,sphagnum
+125, Taxodium,taxodium
+126, Taxus,taxus
+127, Thalictrum,thalictrum
+128, Tilia,tilia
+129, Tsuga heterophylla,tsuga
+130, Tsuga mertensiana,tsuga
+131, Tsuga undifferentiated,tsuga
+132, Ulmus,ulmus
+133, Urticaceae,urticaceae
+134,Xanthium,xanthium

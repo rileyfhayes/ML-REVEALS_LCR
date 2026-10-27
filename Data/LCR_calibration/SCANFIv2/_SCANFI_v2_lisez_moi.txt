@@ -1,0 +1,70 @@
+SCANFI Version 2 – Lisez moi
+
+Dataset citation
+  Guindon L., Correia D.L.P, Manka F. and Smiley B. 2026. SCANFI v2: Spatialized CAnadian National Forest Inventory data product v2. Natural Resources Canada, Canadian Forest Service, Laurentian Forestry Centre, Quebec, Canada. https://doi.org/10.23687/07653869-f303-46c2-a04e-9ab479b73cbf
+
+Data projection
+  - proj4
+    +proj=lcc +lat_0=0 +lon_0=-95 +lat_1=49 +lat_2=77 +x_0=0 +y_0=0 +datum=NAD83 +units=m +no_defs
+  - OGC WKT2:2018
+    PROJCRS["NAD_1983_Canada_Lambert",BASEGEOGCRS["NAD83",DATUM["North American Datum 1983",ELLIPSOID["GRS 1980",6378137,298.257222101004,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4269]],CONVERSION["Lambert Conic Conformal (2SP)",METHOD["Lambert Conic Conformal (2SP)",ID["EPSG",9802]],PARAMETER["Latitude of false origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8821]],PARAMETER["Longitude of false origin",-95,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8822]],PARAMETER["Latitude of 1st standard parallel",49,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8823]],PARAMETER["Latitude of 2nd standard parallel",77,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8824]],PARAMETER["Easting at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8826]],PARAMETER["Northing at false origin",0,LENGTHUNIT["metre",1],ID["EPSG",8827]]],CS[Cartesian,2],AXIS["easting",east,ORDER[1],LENGTHUNIT["metre",1,ID["EPSG",9001]]],AXIS["northing",north,ORDER[2],LENGTHUNIT["metre",1,ID["EPSG",9001]]]]
+    
+Aperçu
+  SCANFI Version 2 (Spatially Continuous Attributes for the National Forest Inventory – Attributs spatiaux continus pour l’Inventaire forestier national) est un produit national mis à jour d’attributs forestiers spatialisés pour le Canada. Il fournit des cartes continues de la structure forestière, de la composition, de la biomasse et de l’âge des peuplements, dérivées des séries temporelles Landsat, des données de l’Inventaire forestier national (IFN) et de couches environnementales auxiliaires.
+
+  Par rapport à SCANFI v1, SCANFI v2 introduit des améliorations substantielles des données d’entrée, des méthodes de modélisation et des performances prédictives, et propose une série temporelle nationale harmonisée de 1985 à 2025.
+
+Description des fichiers
+  - Tous les fichiers sont des rasters GeoTIFF à une résolution de 30 m.
+  - XXXX correspond à l’année associée.
+
+  Attributs de structure forestière
+    Nom du fichier                                      Description
+    SCANFI_att_biomass_XXXX_v2_20260119.tif             Biomasse aérienne (tonnes/ha)
+    SCANFI_att_closure_XXXX_v2_20260119.tif             Fermeture totale du couvert (%)
+    SCANFI_att_height_XXXX_v2_20260119.tif              Hauteur forestière (m)
+    SCANFI_att_nfiLandcover_XXXX_v2_20260119.tif        Classification de l’occupation du sol compatible IFN
+
+
+  Couches de fermeture du couvert par espèce
+    - Dans SCANFI v2, les couches par espèce représentent la fermeture réelle du couvert (%) pour chaque espèce, plutôt que la proportion de la fermeture totale du couvert comme dans SCANFI v1.
+    - Les utilisateurs n’ont donc plus besoin de multiplier la fermeture totale du couvert par les proportions par espèce pour obtenir la fermeture du couvert au niveau des espèces. 
+      Exemples :
+        - Un pixel avec 30 % de fermeture totale du couvert réparti également entre l’épinette noire et le pin gris a 15 % de fermeture du couvert d’épinette noire et 15 % de fermeture du couvert de pin gris.
+        - Un pixel avec 40 % de fermeture du couvert entièrement composé de sapin baumier a 40 % de fermeture du couvert de sapin baumier.
+        - Un pixel avec 100 % de fermeture du couvert composé de 60 % d’épinette noire et de 40 % de sapin baumier a 60 % de fermeture du couvert d’épinette noire et 40 % de fermeture du couvert de sapin baumier.
+    - La biomasse aérienne par espèce peut toujours être approximée en pondérant la biomasse au niveau du pixel par la fermeture relative du couvert par espèce.
+
+    Nom du fichier                                      Description
+    SCANFI_spsCC_balsamFir_XXXX_v2_20260119.tif         Fermeture du couvert du sapin baumier
+    SCANFI_spsCC_blackSpruce_XXXX_v2_20260119.tif       Fermeture du couvert de l’épinette noire
+    SCANFI_spsCC_broadleaf_XXXX_v2_20260119.tif         Fermeture du couvert des feuillus
+    SCANFI_spsCC_douglasFir_XXXX_v2_20260119.tif        Fermeture du couvert du douglas
+    SCANFI_spsCC_jackPine_XXXX_v2_20260119.tif          Fermeture du couvert du pin gris
+    SCANFI_spsCC_lodgepolePine_XXXX_v2_20260119.tif     Fermeture du couvert du pin tordu
+    SCANFI_spsCC_otherConiferous_XXXX_v2_20260119.tif   Fermeture du couvert des autres conifères
+    SCANFI_spsCC_ponderosaPine_XXXX_v2_20260119.tif     Fermeture du couvert du pin ponderosa
+    SCANFI_spsCC_tamarack_XXXX_v2_20260119.tif          Fermeture du couvert du mélèze
+    SCANFI_spsCC_whiteRedPine_XXXX_v2_20260119.tif      Fermeture du couvert des pins blanc et rouge
+
+  Âge de la forêt
+    - L’âge est dérivée de la combinaison de l’historique des perturbations (coupe forestière et feu) et des estimations d’âge de l’IFN pour les peuplements non perturbés.
+    
+    Nom du fichier                                      Description
+    SCANFI_age_median_XXXX_v2_20260119.tif              Âge des peuplements forestiers (années)
+
+
+  Masque d’extrapolation nordique
+    - Masque entier décrivant l’approche de cartographie utilisée.
+    - La valeur 0 identifie les zones cartographiées avec l’approche principale par tuiles.
+    - Les valeurs 1 et 2 identifient respectivement les zones du nord du Québec (1) et du nord de l’Ouest canadien (2) cartographiées à l’aide d’un seul jeu d’apprentissage.
+
+    Nom du fichier
+    SCANFI_north_extrapol_area.tif
+
+
+Notes importantes pour les utilisateurs
+    - Les couches par espèce représentent désormais directement la fermeture du couvert par espèce ; il n’est plus nécessaire de les multiplier par la fermeture totale du couvert, comme c'était le cas pour SCANFI v1.
+    - La biomasse par espèce peut toujours être approximée en pondérant la biomasse au pixel par les proportions de fermeture du couvert par espèce.
+    - SCANFI v2 est optimisé pour des analyses à l’échelle régionale à nationale, et non pour des validations locales au niveau de placettes ou la détection fine de tendances temporelles.
+    - Les zones du nord du Canada extrapolées au-delà de l’échantillonnage IFN sont explicitement définies dans le fichier SCANFI_north_extrapol_area.tif.

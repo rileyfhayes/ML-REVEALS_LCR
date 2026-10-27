@@ -1,0 +1,6 @@
+Data directories that are too big to store on GitHub:
+-- ./Data/LCR_calibration/SCANFIv2/Data/ [~163 GB]
+-- ./Data/TreeMap/2022/ [~9.3 GB]
+-- ./Data/Copernicus Global Dynamic Land Cover/ [~201 GB]
+
+Note: for SCANFIv2 and Copernicus, the aggregated cover objects are ~5-10 GB each. Strictly speaking, only those are necessary to replicate the analysis. Could always just put those in Dryad, and in the Git repo include instructions on what files are necessary to obtain from original sources in order to execute the aggregation scripts. Maximum Dryad dataset size is 300 GB, so the downloaded original cover data is a bit too big.

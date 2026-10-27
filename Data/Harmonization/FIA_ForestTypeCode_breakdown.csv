@@ -1,0 +1,160 @@
+﻿ForestTypeCode_Group,ForestType_Group,ForestTypeCode,ForestType,Region,Needle_Broad,Evergreen_Deciduous,Notes
+100,White / red / jack pine group,101,Jack pine,East,Needleleaf,Evergreen,NA
+100,White / red / jack pine group,102,Red pine,East,Needleleaf,Evergreen,NA
+100,White / red / jack pine group,103,Eastern white pine,East,Needleleaf,Evergreen,NA
+100,White / red / jack pine group,104,Eastern white pine / eastern hemlock,East,Needleleaf,Evergreen,NA
+100,White / red / jack pine group,105,Eastern hemlock,East,Needleleaf,Evergreen,NA
+120,Spruce / fir group,121,Balsam fir,East,Needleleaf,Evergreen,NA
+120,Spruce / fir group,122,White spruce,East / West,Needleleaf,Evergreen,NA
+120,Spruce / fir group,123,Red spruce,East,Needleleaf,Evergreen,NA
+120,Spruce / fir group,124,Red spruce / balsam fir,East,Needleleaf,Evergreen,NA
+120,Spruce / fir group,125,Black spruce,East / West,Needleleaf,Evergreen,NA
+120,Spruce / fir group,126,Tamarack,East,Needleleaf,Deciduous,NA
+120,Spruce / fir group,127,Northern white-cedar,East,Needleleaf,Evergreen,NA
+120,Spruce / fir group,128,Fraser fir,East,Needleleaf,Evergreen,NA
+120,Spruce / fir group,129,Red spruce / Fraser fir,East,Needleleaf,Evergreen,NA
+140,Longleaf / slash pine group,141,Longleaf pine,East,Needleleaf,Evergreen,NA
+140,Longleaf / slash pine group,142,Slash pine,East,Needleleaf,Evergreen,NA
+150,Tropical softwoods group,151,Tropical pines,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,161,Loblolly pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,162,Shortleaf pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,163,Virginia pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,164,Sand pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,165,Table mountain pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,166,Pond pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,167,Pitch pine,East,Needleleaf,Evergreen,NA
+160,Loblolly / shortleaf pine group,168,Spruce pine,East,Needleleaf,Evergreen,NA
+170,Other eastern softwoods group,171,Eastern redcedar,East,Needleleaf,Evergreen,NA
+170,Other eastern softwoods group,172,Florida softwoods,East,Needleleaf,Evergreen,NA
+180,Pinyon / juniper group,182,Rocky Mountain juniper,East / West,Needleleaf,Evergreen,NA
+180,Pinyon / juniper group,184,Juniper woodland,East / West,Needleleaf,Evergreen,NA
+180,Pinyon / juniper group,185,Pinyon / juniper woodland,East / West,Needleleaf,Evergreen,NA
+200,Douglas-fir group,201,Douglas-fir,East / West,Needleleaf,Evergreen,NA
+200,Douglas-fir group,202,Port-Orford-cedar,West,Needleleaf,Evergreen,NA
+200,Douglas-fir group,203,Bigcone Douglas-fir,West,Needleleaf,Evergreen,NA
+220,Ponderosa pine group,221,Ponderosa pine,East / West,Needleleaf,Evergreen,NA
+220,Ponderosa pine group,222,Incense-cedar,West,Needleleaf,Evergreen,NA
+220,Ponderosa pine group,224,Sugar pine,West,Needleleaf,Evergreen,NA
+220,Ponderosa pine group,225,Jeffrey pine,West,Needleleaf,Evergreen,NA
+220,Ponderosa pine group,226,Coulter pine,West,Needleleaf,Evergreen,NA
+240,Western white pine group,241,Western white pine,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,261,White fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,262,Red fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,263,Noble fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,264,Pacific silver fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,265,Engelmann spruce,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,266,Engelmann spruce / subalpine fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,267,Grand fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,268,Subalpine fir,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,269,Blue spruce,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,270,Mountain hemlock,West,Needleleaf,Evergreen,NA
+260,Fir / spruce / mountain hemlock group,271,Alaska-yellow-cedar,West,Needleleaf,Evergreen,NA
+280,Lodgepole pine group,281,Lodgepole pine,West,Needleleaf,Evergreen,NA
+300,Hemlock / Sitka spruce group,301,Western hemlock,West,Needleleaf,Evergreen,NA
+300,Hemlock / Sitka spruce group,304,Western redcedar,West,Needleleaf,Evergreen,NA
+300,Hemlock / Sitka spruce group,305,Sitka spruce,West,Needleleaf,Evergreen,NA
+320,Western larch group,321,Western larch,West,Needleleaf,Deciduous,NA
+340,Redwood group,341,Redwood,West,Needleleaf,Evergreen,NA
+340,Redwood group,342,Giant sequoia,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,361,Knobcone pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,362,Southwestern white pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,363,Bishop pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,364,Monterey pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,365,Foxtail pine / bristlecone pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,366,Limber pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,367,Whitebark pine,West,Needleleaf,Evergreen,NA
+360,Other western softwoods group,368,Miscellaneous western softwoods,West,Needleleaf,Evergreen,"The deciduous subalpine larch is included in this category, but other elements are evergreen."
+360,Other western softwoods group,369,Western juniper,West,Needleleaf,Evergreen,NA
+370,California mixed conifer group,371,California mixed conifer,West,Needleleaf,Evergreen,NA
+380,Exotic softwoods group,381,Scotch pine,East,Needleleaf,Evergreen,NA
+380,Exotic softwoods group,383,Other exotic softwoods,East / West,Needleleaf,Evergreen,NA
+380,Exotic softwoods group,384,Norway spruce,East,Needleleaf,Evergreen,NA
+380,Exotic softwoods group,385,Introduced larch,East,Needleleaf,Deciduous,NA
+390,Other softwoods group,391,Other softwoods,East,Needleleaf,Evergreen,NA
+400,Oak / pine group,401,Eastern white pine / northern red oak / white ash,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,402,Eastern redcedar / hardwood,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,403,Longleaf pine / oak,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,404,Shortleaf pine / oak,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,405,Virginia pine / southern red oak,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,406,Loblolly pine / hardwood,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,407,Slash pine / hardwood,East,Mix_leaf,Mix_phenology,NA
+400,Oak / pine group,409,Other pine / hardwood,East,Mix_leaf,Mix_phenology,NA
+500,Oak / hickory group,501,Post oak / blackjack oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,502,Chestnut oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,503,White oak / red oak / hickory,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,504,White oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,505,Northern red oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,506,Yellow-poplar / white oak / northern red oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,507,Sassafras / persimmon,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,508,Sweetgum / yellow-poplar,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,509,Bur oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,510,Scarlet oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,511,Yellow-poplar,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,512,Black walnut,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,513,Black locust,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,514,Southern scrub oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,515,Chestnut oak / black oak / scarlet oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,516,Cherry / white ash / yellow-poplar,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,517,Elm / ash / black locust,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,519,Red maple / oak,East,Broadleaf,Deciduous,NA
+500,Oak / hickory group,520,Mixed upland hardwoods,East,Broadleaf,Deciduous,NA
+600,Oak / gum / cypress group,601,Swamp chestnut oak / cherrybark oak,East,Broadleaf,Deciduous,NA
+600,Oak / gum / cypress group,602,Sweetgum / Nuttall oak / willow oak,East,Broadleaf,Deciduous,NA
+600,Oak / gum / cypress group,605,Overcup oak / water hickory,East,Broadleaf,Deciduous,NA
+600,Oak / gum / cypress group,606,Atlantic white-cedar,East,Needleleaf,Evergreen,NA
+600,Oak / gum / cypress group,607,Baldcypress / water tupelo,East,Mix_leaf,Deciduous,NA
+600,Oak / gum / cypress group,608,Sweetbay / swamp tupelo / red maple,East,Broadleaf,Deciduous,NA
+600,Oak / gum / cypress group,609,Baldcypress / pondcypress,East,Needleleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,701,Black ash / American elm / red maple,East,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,702,River birch / sycamore,East,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,703,Cottonwood,East / West,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,704,Willow,East / West,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,705,Sycamore / pecan / American elm,East,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,706,Sugarberry / hackberry / elm / green ash,East,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,707,Silver maple / American elm,East,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,708,Red maple / lowland,East,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,709,Cottonwood / willow,East / West,Broadleaf,Deciduous,NA
+700,Elm / ash / cottonwood group,722,Oregon ash,West,Broadleaf,Deciduous,NA
+800,Maple / beech / birch group,801,Sugar maple / beech / yellow birch,East,Broadleaf,Deciduous,NA
+800,Maple / beech / birch group,802,Black cherry,East,Broadleaf,Deciduous,NA
+800,Maple / beech / birch group,805,Hard maple / basswood,East,Broadleaf,Deciduous,NA
+800,Maple / beech / birch group,809,Red maple / upland,East,Broadleaf,Deciduous,NA
+900,Aspen / birch group,901,Aspen,East / West,Broadleaf,Deciduous,NA
+900,Aspen / birch group,902,Paper birch,East / West,Broadleaf,Deciduous,NA
+900,Aspen / birch group,903,Gray birch,East,Broadleaf,Deciduous,NA
+900,Aspen / birch group,904,Balsam poplar,East / West,Broadleaf,Deciduous,NA
+900,Aspen / birch group,905,Pin cherry,East / West,Broadleaf,Deciduous,NA
+910,Alder / maple group,911,Red alder,West,Broadleaf,Deciduous,NA
+910,Alder / maple group,912,Bigleaf maple,West,Broadleaf,Deciduous,NA
+920,Western oak group,921,Gray pine,West,Needleleaf,Evergreen,NA
+920,Western oak group,922,California black oak,West,Broadleaf,Deciduous,NA
+920,Western oak group,923,Oregon white oak,West,Broadleaf,Deciduous,NA
+920,Western oak group,924,Blue oak,West,Broadleaf,Deciduous,NA
+920,Western oak group,931,Coast live oak,West,Broadleaf,Evergreen,NA
+920,Western oak group,933,Canyon live oak,West,Broadleaf,Evergreen,NA
+920,Western oak group,934,Interior live oak,West,Broadleaf,Evergreen,NA
+920,Western oak group,935,California white oak (valley oak),West,Broadleaf,Deciduous,NA
+940,Tanoak / laurel group,941,Tanoak,West,Broadleaf,Evergreen,NA
+940,Tanoak / laurel group,942,California laurel,West,Broadleaf,Evergreen,NA
+940,Tanoak / laurel group,943,Giant chinkapin,West,Broadleaf,Evergreen,NA
+960,Other hardwoods group,961,Pacific madrone,West,Broadleaf,Evergreen,NA
+960,Other hardwoods group,962,Other hardwoods,West,Broadleaf,Deciduous,NA
+970,Woodland hardwoods group,971,Deciduous oak woodland,West,Broadleaf,Deciduous,NA
+970,Woodland hardwoods group,972,Evergreen oak woodland,West,Broadleaf,Evergreen,NA
+970,Woodland hardwoods group,973,Mesquite woodland,West,Broadleaf,Deciduous,NA
+970,Woodland hardwoods group,974,Cercocarpus (mountain brush) woodland,West,Broadleaf,Deciduous,NA
+970,Woodland hardwoods group,975,Intermountain maple woodland,West,Broadleaf,Deciduous,NA
+970,Woodland hardwoods group,976,Miscellaneous woodland hardwoods,West,Broadleaf,Deciduous,NA
+980,Tropical hardwoods group,982,Mangrove,East,Broadleaf,Evergreen,NA
+980,Tropical hardwoods group,983,Palms,East / West,Broadleaf,Evergreen,NA
+980,Tropical hardwoods group,984,Dry forest,West,Broadleaf,Mix_phenology,"Category includes deciduous, semi-deciduous, and semi-evergreen taxa."
+980,Tropical hardwoods group,985,Moist forest,West,Broadleaf,Evergreen,NA
+980,Tropical hardwoods group,986,Wet and rain forest,West,Broadleaf,Evergreen,NA
+980,Tropical hardwoods group,987,Lower montane wet and rain forest,West,Broadleaf,Evergreen,NA
+980,Tropical hardwoods group,988,Cloud forest,West,Broadleaf,Evergreen,NA
+980,Tropical hardwoods group,989,Other tropical hardwoods,West,Broadleaf,Evergreen,NA
+990,Exotic hardwoods group,991,Paulownia,East,Broadleaf,Deciduous,NA
+990,Exotic hardwoods group,992,Melaleuca,East,Broadleaf,Evergreen,NA
+990,Exotic hardwoods group,993,Eucalyptus,East / West,Broadleaf,Evergreen,NA
+990,Exotic hardwoods group,995,Other exotic hardwoods,East / West,Broadleaf,Mix_phenology,"Category includes evergreen and deciduous taxa, but it is doubtful that a stand assigned this code will always include a mixture of both."
+999,Nonstocked,NA,NA,East / West,NA,NA,NA

@@ -1,0 +1,58 @@
+depositionalenvironment,cover_big_r,ML_include,REVEALS_include,REVEALS_type
+Air Pollen Sampler,FALSE,TRUE,FALSE,delete
+Artificial Lake,TRUE,TRUE,TRUE,Lacu
+Beaver Dam,FALSE,TRUE,FALSE,delete
+Bog,TRUE,TRUE,TRUE,Palu
+Brackish Marsh,TRUE,TRUE,TRUE,Palu
+Cattle Tank,FALSE,TRUE,FALSE,delete
+Cave,FALSE,TRUE,FALSE,delete
+Cirque Lake,TRUE,TRUE,TRUE,Lacu
+Deflation Basin Lake,TRUE,TRUE,TRUE,Lacu
+Drift Filled Valley Lake,TRUE,TRUE,TRUE,Lacu
+Dune Dammed Lake,TRUE,TRUE,TRUE,Lacu
+Excavated Pond,TRUE,TRUE,TRUE,Lacu
+Fen,TRUE,TRUE,TRUE,Palu
+Fluvial Origin Lake,TRUE,TRUE,TRUE,Lacu
+Glacial Meltwater Channel Lake,TRUE,TRUE,TRUE,Lacu
+Glacial Origin Lake,TRUE,TRUE,TRUE,Lacu
+Glacial Scour Lake,TRUE,TRUE,TRUE,Lacu
+Humus,FALSE,TRUE,FALSE,delete
+Ice Thrust Lake,TRUE,TRUE,TRUE,Lacu
+Interdunal Lake,TRUE,TRUE,TRUE,Lacu
+Kettle Lake,TRUE,TRUE,TRUE,Lacu
+Lacustrine,TRUE,TRUE,TRUE,Lacu
+Landslide Origin Lake,TRUE,TRUE,TRUE,Lacu
+Lava Flow Dammed Lake,TRUE,TRUE,TRUE,Lacu
+Mangrove Swamp,TRUE,TRUE,TRUE,Palu
+Marsh,TRUE,TRUE,TRUE,Palu
+Mire,TRUE,TRUE,TRUE,Palu
+Moist Soil,FALSE,TRUE,FALSE,delete
+Moraine Dammed Lake,TRUE,TRUE,TRUE,Lacu
+Moss Polster,FALSE,TRUE,FALSE,delete
+Natural Lake,TRUE,TRUE,TRUE,Lacu
+Natural Lake (Origin Unknown),TRUE,TRUE,TRUE,Lacu
+Organic Detritus,FALSE,TRUE,FALSE,delete
+Oxbow Lake,TRUE,TRUE,TRUE,Lacu
+Palustrine,TRUE,TRUE,TRUE,Palu
+Playa,FALSE,TRUE,FALSE,delete
+Polster,FALSE,TRUE,FALSE,delete
+Pond,TRUE,TRUE,TRUE,Lacu
+Pool,FALSE,TRUE,FALSE,delete
+Raised Bog,TRUE,TRUE,TRUE,Palu
+Reservoir,TRUE,TRUE,TRUE,Lacu
+River Terrace,FALSE,TRUE,FALSE,delete
+Salt Marsh,TRUE,TRUE,TRUE,Palu
+Slough,FALSE,TRUE,FALSE,delete
+Small Hollow,FALSE,TRUE,FALSE,delete
+Soil,FALSE,TRUE,FALSE,delete
+Solution Origin Lake,TRUE,TRUE,TRUE,Lacu
+Spring Pond,TRUE,TRUE,TRUE,Lacu
+Stock Dam,TRUE,TRUE,TRUE,Lacu
+Swamp,TRUE,TRUE,TRUE,Palu
+Tectonic Origin Lake,TRUE,TRUE,TRUE,Lacu
+Terrestrial,FALSE,TRUE,FALSE,delete
+Unknown,FALSE,TRUE,FALSE,delete
+Vernal Pool,FALSE,TRUE,FALSE,delete
+Wind Origin Lake,TRUE,TRUE,TRUE,Lacu
+Glacial Outburst Flood Lake,TRUE,TRUE,TRUE,Lacu
+Fluvial terrace lake,TRUE,TRUE,TRUE,Lacu

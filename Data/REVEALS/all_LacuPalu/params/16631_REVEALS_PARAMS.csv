@@ -1,0 +1,17 @@
+"species","PPEs","PPE.errors","fallspeed"
+"alnus",2.7,0.12,0.021
+"ambrosia",1.36,0.36,0.013
+"artemisia",1.35,0.24,0.012
+"asteraceae",0.59,0.13,0.025
+"caryophyllaceae",0.6,0.05,0.041
+"chenopodiaceae_amaranthaceae",5.24,0.5,0.011
+"cupressaceae",1.11,0.09,0.01
+"cyperaceae",0.98,0.03,0.031
+"fraxinus",2.42,0.19,0.02
+"pinus",14.1,0.45,0.033
+"plantaginaceae",5.96,0.31,0.019
+"poaceae",1,0.05,0.026
+"populus",0.67,0.09,0.026
+"quercus",2.08,0.43,0.035
+"rumex_oxyria",2.79,0.17,0.014
+"ulmus",2.24,0.46,0.026

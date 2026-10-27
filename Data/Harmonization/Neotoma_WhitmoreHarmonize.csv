@@ -1,0 +1,948 @@
+,x,split,Whitmore,ecogroup
+19,Abies,abies,abies,TRSH
+218,Abies balsamea,abies,abies,TRSH
+864,Abutilon-type,abutilon-type,delete,UPHE
+312,Acacia,acacia,delete,TRSH
+430,Acacia koa,acacia,delete,TRSH
+393,Acalypha,acalypha,delete,UPHE
+392,Acanthaceae,acanthaceae,delete,UPHE
+5,Acer,acer,acer,TRSH
+46,Acer negundo,acer,acer,TRSH
+54,Acer saccharum,acer,acer,TRSH
+105,Acer rubrum,acer,acer,TRSH
+181,Acer undiff.,acer,acer,TRSH
+198,Acer spicatum,acer,acer,TRSH
+199,Acer pensylvanicum,acer,acer,TRSH
+456,Acer saccharinum,acer,acer,TRSH
+542,Acer saccharinum-type,acer,acer,TRSH
+714,Acer saccharum-type,acer,acer,TRSH
+937,Acer macrophyllum-type,acer,acer,TRSH
+939,Acer circinatum-type,acer,acer,TRSH
+755,Achillea-type,achillea-type,delete,UPHE
+784,Adenostoma fasciculatum,adenostoma,delete,TRSH
+806,Adenostoma,adenostoma,delete,TRSH
+808,Adenostoma sparsifolium,adenostoma,delete,TRSH
+503,Adiantum,adiantum,delete,VACR
+577,Ageratum houstonianum,ageratum,delete,UPHE
+332,Alchornea,alchornea,delete,TRSH
+234,Alisma,alisma,delete,AQVP
+724,Allium,allium,delete,UPHE
+911,Allium-type,allium-type,delete,UPHE
+8,Alnus,alnus,alnus,TRSH
+18,Alnus rubra,alnus,alnus,TRSH
+72,Alnus incana,alnus,alnus,TRSH
+83,Alnus viridis subsp. crispa,alnus,alnus,TRSH
+92,Alnus viridis,alnus,alnus,TRSH
+103,Alnus incana-type,alnus,alnus,TRSH
+244,Alnus viridis subsp. crispa-type,alnus,alnus,TRSH
+259,Alnus undiff.,alnus,alnus,TRSH
+477,Alnus rubra-type,alnus,alnus,TRSH
+478,Alnus viridis subsp. sinuata-type,alnus,alnus,TRSH
+558,Alnus serrulata,alnus,alnus,TRSH
+713,Alnus viridis-type,alnus,alnus,TRSH
+788,Alnus (pentaporate),alnus,alnus,TRSH
+807,Alnus (tetraporate),alnus,alnus,TRSH
+810,Alnus (triporate),alnus,alnus,TRSH
+360,Alternanthera,alternanthera,delete,UPHE
+557,Alternanthera philoxeroides,alternanthera,delete,UPHE
+40,Amaranthaceae,amaranthaceae,chenopodiaceae_amaranthaceae,UPHE
+126,Amaranthaceae undiff.,amaranthaceae,chenopodiaceae_amaranthaceae,UPHE
+565,Amaranthaceae (type B),amaranthaceae,chenopodiaceae_amaranthaceae,UPHE
+566,Amaranthaceae (type C),amaranthaceae,chenopodiaceae_amaranthaceae,UPHE
+570,Amaranthaceae (type A),amaranthaceae,chenopodiaceae_amaranthaceae,UPHE
+677,Amaranthaceae (type 1),amaranthaceae,chenopodiaceae_amaranthaceae,UPHE
+572,Amaranthus australis,amaranthus,chenopodiaceae_amaranthaceae,UPHE
+665,Amaranthus-type,amaranthus-type,chenopodiaceae_amaranthaceae,UPHE
+321,Amaryllidaceae,amaryllidaceae,delete,UPHE
+61,Ambrosia,ambrosia,ambrosia,UPHE
+568,Ambrosia artemisiifolia,ambrosia,ambrosia,UPHE
+36,Ambrosia-type,ambrosia-type,ambrosia,UPHE
+132,Ambrosiinae,ambrosiinae,delete,UPHE
+647,Amelanchier-type,amelanchier-type,delete,TRSH
+278,Amorpha,amorpha,amorpha,UPHE
+513,Amorpha-type,amorpha-type,amorpha,UPHE
+338,Anacardiaceae,anacardiaceae,anacardiaceae,TRSH
+809,Anacardiaceae undiff.,anacardiaceae,anacardiaceae,TRSH
+674,Anacardium (type B),anacardium,anacardiaceae,TRSH
+682,Anacardium (type A),anacardium,anacardiaceae,TRSH
+562,Andropogon,andropogon,delete,UPHE
+730,Anemone cylindrica-type,anemone,delete,UPHE
+770,Anemone canadensis-type,anemone,delete,UPHE
+24,Angiospermae undiff. (herbs),angiospermae,delete,UPHE
+419,Angiospermae undiff.,angiospermae,delete,SEED
+710,Angiospermae (polyporate),angiospermae,delete,SEED
+711,"Angiospermae (reticulate, tetrad)",angiospermae,delete,SEED
+495,Annonaceae,annonaceae,delete,TRSH
+113,Apiaceae,apiaceae,apiaceae,UPHE
+379,Apocynaceae,apocynaceae,delete,UPHE
+22,Aquifoliaceae,aquifoliaceae,aquifoliaceae,TRSH
+732,Aquilapollenites,aquilapollenites,delete,ANAC
+835,Araceae-type,araceae-type,delete,UPHE
+395,Araliaceae,araliaceae,delete,UPHE
+524,Arceuthobium,arceuthobium,arceuthobium,TRSH
+122,Arceuthobium/Loranthaceae,arceuthobium/loranthaceae,arceuthobium,TRSH
+172,Arctostaphylos,arctostaphylos,delete,TRSH
+322,Arecaceae,arecaceae,arecaceae,PALM
+63,Armeria,armeria,armeria,UPHE
+27,Artemisia,artemisia,artemisia,UPHE
+890,Artemisia-type,artemisia-type,artemisia,UPHE
+431,Aspleniaceae,aspleniaceae,delete,VACR
+425,Astelia,astelia,delete,UPHE
+903,Aster-type,aster-type,asteraceae,UPHE
+23,Asteraceae undiff.,asteraceae,asteraceae,UPHE
+80,Asteraceae,asteraceae,asteraceae,UPHE
+480,Asteraceae (high spine),asteraceae,asteraceae,UPHE
+481,Asteraceae (low spine),asteraceae,asteraceae,UPHE
+668,Asteraceae (type 1),asteraceae,asteraceae,UPHE
+669,Asteraceae (type 3),asteraceae,asteraceae,UPHE
+670,Asteraceae (type 5),asteraceae,asteraceae,UPHE
+678,Asteraceae (type 8),asteraceae,asteraceae,UPHE
+685,Asteraceae (type 4),asteraceae,asteraceae,UPHE
+721,Asteraceae cf. Cirsium,asteraceae,asteraceae,UPHE
+933,"Asteraceae (lophate, echinate)",asteraceae,asteraceae,UPHE
+47,Asteroideae,asteroideae,asteraceae,UPHE
+84,Asteroideae undiff.,asteroideae,asteraceae,UPHE
+305,Asteroideae (coarse spine),asteroideae,asteraceae,UPHE
+274,Athyrium filix-femina,athyrium,delete,VACR
+427,Athyrium microphyllum-type,athyrium,delete,VACR
+509,Athyrium,athyrium,delete,VACR
+533,Aureobasidium/Delitschia,aureobasidium/delitschia,delete,FUNG
+482,Author's pollen sum,author's,delete,LABO
+743,Avena-type,avena-type,delete,UPHE
+737,Avena/Triticum,avena/triticum,delete,UPHE
+492,Avicennia,avicennia,delete,MANG
+594,Baccharis glomeruliflora,baccharis,delete,AQVP
+391,Banara,banara,delete,TRSH
+686,Batis,batis,delete,TRSH
+354,Begonia,begonia,delete,UPHE
+13,Betula,betula,betula,TRSH
+207,Betula mean pollen-grain diameter,betula,delete,BIOM
+917,Betula occidentalis,betula,betula,TRSH
+540,Betulaceae undiff.,betulaceae,delete,TRSH
+595,Bidens,bidens,delete,UPHE
+501,Bidens-type,bidens-type,delete,UPHE
+328,Bignoniaceae,bignoniaceae,delete,TRSH
+114,Bistorta vivipara,bistorta,delete,UPHE
+656,Bistorta bistortoides-type,bistorta,delete,UPHE
+657,Bistorta officinalis,bistorta,delete,UPHE
+758,Bistorta officinalis-type,bistorta,delete,UPHE
+849,Bistorta bistortoides,bistorta,delete,UPHE
+576,Blechnum serrulatum,blechnum,delete,VACR
+394,Bocconia,bocconia,delete,TRSH
+299,Boerhavia,boerhavia,delete,UPHE
+279,Boraginaceae,boraginaceae,boraginaceae,UPHE
+144,Botrychium,botrychium,botrychium,VACR
+264,Botrychium simplex-type,botrychium,botrychium,VACR
+473,Botryococcus,botryococcus,delete,ALGA
+439,Brasenia schreberi,brasenia,delete,AQVP
+747,Brasenia,brasenia,delete,AQVP
+629,Brassica,brassica,brassicaceae,UPHE
+799,Brassica-type,brassica-type,brassicaceae,UPHE
+127,Brassicaceae,brassicaceae,brassicaceae,UPHE
+718,Brassicaceae undiff.,brassicaceae,brassicaceae,UPHE
+295,Brassicaceae-type undiff.,brassicaceae-type,brassicaceae,UPHE
+918,Brodiaea-type,brodiaea-type,delete,UPHE
+424,Broussaisia arguta,broussaisia,delete,TRSH
+530,Bryophyta,bryophyta,delete,UPBR
+151,Bryophytina,bryophytina,delete,UPBR
+468,Bryopsida,bryopsida,delete,UPBR
+483,Bumelia,bumelia,delete,TRSH
+308,Bursera microphylla,bursera,delete,TRSH
+324,Bursera,bursera,delete,TRSH
+319,Byrsonima,byrsonima,delete,TRSH
+506,Cabomba,cabomba,delete,AQVP
+298,Cactaceae undiff.,cactaceae,cactaceae,SUCC
+931,Cactaceae,cactaceae,cactaceae,SUCC
+329,Caesalpinia,caesalpinia,delete,TRSH
+829,Callitriche,callitriche,delete,AQVP
+192,Caltha,caltha,delete,AQVP
+605,Calycanthus floridus,calycanthus,delete,TRSH
+763,Calystegia,calystegia,delete,UPHE
+169,Campanula,campanula,campanulaceae,UPHE
+734,Campanula rotundifolia-type,campanula,campanulaceae,UPHE
+740,Campanula aparinoides-type,campanula,campanulaceae,UPHE
+129,Campanulaceae,campanulaceae,campanulaceae,UPHE
+549,Cannabis sativa-type,cannabis,delete,UPHE
+231,Caprifoliaceae sensu lato,caprifoliaceae,caprifoliaceae,TRSH
+280,Caprifoliaceae,caprifoliaceae,caprifoliaceae,TRSH
+301,Carnegiea-type,carnegiea-type,delete,SUCC
+261,Carpinus,carpinus,ostrya_carpinus,TRSH
+38,Carya,carya,carya,TRSH
+380,Caryocar,caryocar,delete,TRSH
+108,Caryophyllaceae,caryophyllaceae,caryophyllaceae,UPHE
+315,Cassia,cassia,delete,TRSH
+179,Cassiope,cassiope,delete,TRSH
+263,Cassiope-type,cassiope-type,delete,TRSH
+107,Castanea,castanea,castanea,TRSH
+873,Castanea?,castanea?,delete,TRSH
+485,Casuarina,casuarina,delete,TRSH
+588,Casuarina equisetifolia subsp. equisetifolia,casuarina,delete,TRSH
+627,Ceanothus,ceanothus,ceanothus,TRSH
+792,Ceanothus-type,ceanothus-type,ceanothus,TRSH
+779,Ceanothus/Rhamnus,ceanothus/rhamnus,delete,TRSH
+351,Cecropia,cecropia,delete,TRSH
+239,Cedrus,cedrus,delete,TRSH
+180,Celtis,celtis,celtis,TRSH
+902,Centaurea-type,centaurea-type,delete,UPHE
+344,Centropogon,centropogon,delete,UPHE
+447,Cephalanthus,cephalanthus,cephalanthus,TRSH
+603,Cephalanthus occidentalis,cephalanthus,cephalanthus,TRSH
+68,Cercocarpus,cercocarpus,cercocarpus,TRSH
+919,Cercocarpus ledifolius,cercocarpus,cercocarpus,TRSH
+469,cf. Populus,cf.,delete,TRSH
+703,cf. Thomsonipollis,cf.,delete,EUDI
+777,cf. Polygonum,cf.,delete,UPHE
+908,cf. Silene,cf.,delete,UPHE
+909,cf. Phlox,cf.,delete,UPHE
+916,cf. Prunus,cf.,delete,TRSH
+928,cf. Fendlera,cf.,delete,TRSH
+813,Chaetomium,chaetomium,delete,FUNG
+528,Chamaecyparis,chamaecyparis,delete,TRSH
+865,Cheilanthes,cheilanthes,delete,VACR
+252,Chenopodium,chenopodium,chenopodiaceae_amaranthaceae,UPHE
+402,Chenopodium oahuense,chenopodium,chenopodiaceae_amaranthaceae,UPHE
+516,Chenopodium-type,chenopodium-type,chenopodiaceae_amaranthaceae,UPHE
+689,Chenopodium-type undiff.,chenopodium-type,chenopodiaceae_amaranthaceae,UPHE
+800,Chenopodium/Amaranthus,chenopodium/amaranthus,chenopodiaceae_amaranthaceae,UPHE
+781,Chenopodium/Amaranthus-type,chenopodium/amaranthus-type,chenopodiaceae_amaranthaceae,UPHE
+803,Chrysolepis,chrysolepis,chrysolepis_lithocarpus,TRSH
+811,Chrysolepis/Lithocarpus,chrysolepis/lithocarpus,chrysolepis_lithocarpus,TRSH
+408,Cibotium,cibotium,delete,VACR
+885,Cichorieae,cichorieae,delete,UPHE
+50,Cichorioideae,cichorioideae,delete,UPHE
+602,Cicuta maculata,cicuta,delete,UPHE
+883,Cirsium,cirsium,delete,UPHE
+795,Cirsium-type,cirsium-type,delete,UPHE
+751,Cistaceae,cistaceae,delete,UPHE
+486,Cladium,cladium,delete,AQVP
+580,Cladium mariscus subsp. jamaicense,cladium,delete,AQVP
+905,Cladosporium,cladosporium,delete,FUNG
+440,Clethra,clethra,delete,TRSH
+854,Clusiaceae,clusiaceae,delete,TRSH
+613,Colocasia esculenta,colocasia,delete,UPHE
+745,Comandra,comandra,delete,UPHE
+750,Comarum palustre-type,comarum,delete,UPHE
+310,Combretaceae/Melastomataceae,combretaceae/melastomataceae,delete,TRSH
+250,Comptonia,comptonia,delete,TRSH
+377,Connaraceae,connaraceae,delete,TRSH
+493,Conocarpus,conocarpus,delete,MANG
+348,Convolvulaceae,convolvulaceae,delete,UPHE
+727,Convolvulus arvensis,convolvulus,delete,UPHE
+756,Convolvulus,convolvulus,delete,UPHE
+531,Coprinus,coprinus,delete,FUNG
+416,Coprosma,coprosma,delete,TRSH
+378,Cordia,cordia,delete,TRSH
+938,Cornaceae,cornaceae,delete,TRSH
+65,Cornus,cornus,cornus,TRSH
+157,Cornus canadensis,cornus,cornus,TRSH
+643,Cornus sericea-type,cornus,cornus,TRSH
+749,Cornus undiff.,cornus,cornus,TRSH
+912,Cornus sericea,cornus,cornus,TRSH
+475,"Corroded, degraded, or thinned","corroded,",delete,LABO
+28,Corylus,corylus,corylus,TRSH
+270,Corylus-type,corylus-type,corylus,TRSH
+834,Crassula,crassula,delete,UPHE
+920,Crataegus douglasii,crataegus,delete,TRSH
+339,Croton,croton,delete,TRSH
+367,Cucurbitaceae,cucurbitaceae,delete,UPHE
+7,Cupressaceae,cupressaceae,cupressaceae,TRSH
+504,Cupressaceae undiff.,cupressaceae,cupressaceae,TRSH
+489,Cupressaceae/Taxaceae,cupressaceae/taxaceae,delete,TRSH
+183,Cyclachaena xanthiifolia-type,cyclachaena,delete,UPHE
+554,Cyclachaena xanthiifolia,cyclachaena,delete,UPHE
+598,Cynoctonum,cynoctonum,delete,UPHE
+16,Cyperaceae,cyperaceae,cyperaceae,UPHE
+484,Cyperaceae undiff.,cyperaceae,cyperaceae,UPHE
+586,Cyperaceae (<50 µm),cyperaceae,cyperaceae,UPHE
+617,Cyperus,cyperus,cyperaceae,UPHE
+519,Cyrilla racemiflora,cyrilla,delete,TRSH
+347,Dalbergia,dalbergia,delete,TRSH
+515,Dalea,dalea,delete,UPHE
+622,Dalea candida-type,dalea,delete,UPHE
+624,Dalea purpurea,dalea,delete,UPHE
+491,Decodon verticillatus,decodon,delete,AQVP
+655,Delphinium-type,delphinium-type,delete,UPHE
+372,Dendropanax,dendropanax,delete,UPHE
+518,Dinoflagellata,dinoflagellata,delete,DINO
+488,Diospyros,diospyros,delete,TRSH
+98,Diphasiastrum complanatum,diphasiastrum,delete,VACR
+165,Diphasiastrum complanatum-type,diphasiastrum,delete,VACR
+217,Diphasiastrum complanatum/D. tristachyum,diphasiastrum,delete,VACR
+762,Diporotheca,diporotheca,delete,FUNG
+353,Dodonaea,dodonaea,delete,TRSH
+401,Dodonaea viscosa,dodonaea,delete,TRSH
+225,Drosera,drosera,delete,AQVP
+140,Dryas,dryas,dryas,UPHE
+334,Drymaria,drymaria,delete,UPHE
+414,Dryopteris,dryopteris,delete,VACR
+417,Dryopteris glabra-type,dryopteris,delete,VACR
+62,Dryopteris-type,dryopteris-type,delete,VACR
+590,Eichhornia crassipes,eichhornia,delete,AQVP
+275,Elaeagnaceae,elaeagnaceae,elaeagnaceae,TRSH
+208,Elaeagnus,elaeagnus,elaeagnaceae,TRSH
+257,Elaeagnus commutata,elaeagnus,elaeagnaceae,TRSH
+887,Elaeagnus/Shepherdia argentea,elaeagnus/shepherdia,elaeagnaceae,TRSH
+574,Eleocharis,eleocharis,delete,UPHE
+174,Empetrum,empetrum,delete,TRSH
+309,Encelia-type,encelia-type,delete,TRSH
+262,Ephedra,ephedra,ephedra,TRSH
+471,Ephedra trifurca-type,ephedra,ephedra,TRSH
+472,Ephedra viridis-type,ephedra,ephedra,TRSH
+556,Ephedra nevadensis-type,ephedra,ephedra,TRSH
+871,Ephedra nevadensis,ephedra,ephedra,TRSH
+872,Ephedra torreyana,ephedra,ephedra,TRSH
+877,Ephedra (simple folds),ephedra,ephedra,TRSH
+880,Ephedra (branched folds),ephedra,ephedra,TRSH
+924,Ephedra nevadensis/E. viridis-type,ephedra,ephedra,TRSH
+925,Ephedra torreyana-type,ephedra,ephedra,TRSH
+109,Epilobium,epilobium,delete,UPHE
+226,Epilobium/Oenothera,epilobium/oenothera,delete,UPHE
+474,Equisetaceae,equisetaceae,delete,VACR
+117,Equisetum,equisetum,equisetum,VACR
+4,Ericaceae,ericaceae,ericaceae,TRSH
+155,Ericaceae undiff.,ericaceae,ericaceae,TRSH
+134,Ericales,ericales,ericales,TRSH
+163,Ericales undiff.,ericales,ericales,TRSH
+240,Ericoideae,ericoideae,delete,TRSH
+223,Eriocaulon,eriocaulon,delete,AQVP
+398,Eriogonum,eriogonum,eriogonum,UPHE
+913,Eriogonum heracleoides-type,eriogonum,eriogonum,UPHE
+780,Eriogonum-type,eriogonum-type,eriogonum,UPHE
+797,Erodium,erodium,delete,UPHE
+93,Eucalyptus spike,eucalyptus,delete,LABO
+505,Eucalyptus tablets,eucalyptus,delete,LABO
+658,Eucalyptus suspension,eucalyptus,delete,LABO
+856,Eucalyptus,eucalyptus,delete,TRSH
+592,Eudicotyledoneae (tricolporate),eudicotyledoneae,delete,SEED
+673,"Eudicotyledoneae (triporate, type 1)",eudicotyledoneae,delete,SEED
+676,Eudicotyledoneae (tricolporate) undiff.,eudicotyledoneae,delete,SEED
+680,"Eudicotyledoneae (tricolpate, type 1)",eudicotyledoneae,delete,SEED
+687,"Eudicotyledoneae (triporate, type 3)",eudicotyledoneae,delete,SEED
+691,Eudicotyledoneae (brevicolpate),eudicotyledoneae,delete,SEED
+694,Eudicotyledoneae (polycolpate),eudicotyledoneae,delete,SEED
+696,"Eudicotyledoneae (tricolporate, type 1)",eudicotyledoneae,delete,SEED
+699,"Eudicotyledoneae (tricolporate, type 3)",eudicotyledoneae,delete,SEED
+700,"Eudicotyledoneae (tricolporate, type 2)",eudicotyledoneae,delete,SEED
+702,"Eudicotyledoneae (tricolpate, perprolate)",eudicotyledoneae,delete,SEED
+705,"Eudicotyledoneae (tricolporate, type 4)",eudicotyledoneae,delete,SEED
+706,Eudicotyledoneae (triporate) undiff.,eudicotyledoneae,delete,SEED
+707,"Eudicotyledoneae (triporate, type 2)",eudicotyledoneae,delete,SEED
+708,Eudicotyledoneae (hexacolpate),eudicotyledoneae,delete,SEED
+695,Eugenia,eugenia,delete,TRSH
+585,Eupatorium,eupatorium,delete,UPHE
+304,Euphorbia,euphorbia,euphorbiaceae,UPHE
+376,Euphorbiaceae,euphorbiaceae,euphorbiaceae,UPHE
+64,Fabaceae,fabaceae,fabaceae,UPHE
+357,Fabaceae undiff.,fabaceae,fabaceae,UPHE
+819,Fagaceae,fagaceae,delete,TRSH
+769,Fagopyrum,fagopyrum,delete,UPHE
+12,Fagus,fagus,fagus,TRSH
+821,Fagus grandifolia,fagus,fagus,TRSH
+359,Faramea,faramea,delete,TRSH
+828,Festuca (pore 2.5 µm),festuca,delete,UPHE
+352,Ficus,ficus,delete,TRSH
+560,Ficus aurea,ficus,delete,TRSH
+578,Fimbristylis,fimbristylis,delete,UPHE
+300,Fouquieria splendens,fouquieria,delete,TRSH
+400,Fragaria-type,fragaria-type,delete,UPHE
+3,Fraxinus,fraxinus,fraxinus,TRSH
+75,Fraxinus pennsylvanica/F. americana-type,fraxinus,fraxinus,TRSH
+101,Fraxinus nigra-type,fraxinus,fraxinus,TRSH
+106,Fraxinus pennsylvanica-type,fraxinus,fraxinus,TRSH
+277,Fraxinus nigra,fraxinus,fraxinus,TRSH
+460,Fraxinus (tricolpate),fraxinus,fraxinus,TRSH
+461,Fraxinus undiff.,fraxinus,fraxinus,TRSH
+463,Fraxinus (tetracolpate),fraxinus,fraxinus,TRSH
+529,Fraxinus americana,fraxinus,fraxinus,TRSH
+532,Fraxinus quadrangulata/F. nigra-type,fraxinus,fraxinus,TRSH
+555,Fraxinus americana-type,fraxinus,fraxinus,TRSH
+652,Fraxinus pennsylvanica,fraxinus,fraxinus,TRSH
+434,Freycinetia arborea,freycinetia,delete,TRSH
+596,Fuirena,fuirena,delete,UPHE
+536,Fungi,fungi,delete,FUNG
+812,Fungi undiff.,fungi,delete,FUNG
+538,Fusarium,fusarium,delete,FUNG
+224,Galium,galium,delete,UPHE
+760,Galium-type,galium-type,delete,UPHE
+739,Gaura,gaura,delete,UPHE
+761,Gelasinospora,gelasinospora,delete,FUNG
+388,Genipa,genipa,delete,TRSH
+716,Gentiana andrewsii-type,gentiana,delete,UPHE
+946,Gentiana,gentiana,delete,UPHE
+173,Gentianaceae,gentianaceae,delete,UPHE
+876,Geraniaceae,geraniaceae,delete,UPHE
+399,Geranium,geranium,delete,UPHE
+817,Geum,geum,delete,UPHE
+525,Geum-type,geum-type,delete,UPHE
+886,Glomeromycota (vesicular-arbuscular mycorrhiza),glomeromycota,delete,FUNG
+754,Glomus,glomus,delete,FUNG
+517,Gordonia,gordonia,delete,TRSH
+423,Grammitidoideae,grammitidoideae,delete,VACR
+316,Guettarda,guettarda,delete,TRSH
+368,Gustavia,gustavia,delete,TRSH
+159,Gymnocarpium,gymnocarpium,delete,VACR
+896,Gymnocarpium dryopteris-type,gymnocarpium,delete,VACR
+511,Haloragaceae,haloragaceae,delete,AQVP
+870,Hamamelis,hamamelis,delete,TRSH
+365,Hedyosmum,hedyosmum,delete,TRSH
+717,Hedysarum,hedysarum,delete,UPHE
+386,Heisteria,heisteria,delete,TRSH
+798,Helianthus-type,helianthus-type,delete,UPHE
+340,Hieronyma,hieronyma,delete,TRSH
+936,Hippocastanoideae,hippocastanoideae,delete,TRSH
+268,Hippuris,hippuris,delete,AQVP
+522,Humulus,humulus,delete,UPHE
+735,Humulus lupulus,humulus,delete,UPHE
+152,Humulus/Cannabis,humulus/cannabis,delete,UPHE
+500,Humulus/Cannabis sativa,humulus/cannabis,delete,UPHE
+87,Huperzia lucidula,huperzia,delete,VACR
+95,Huperzia selago,huperzia,delete,VACR
+412,Huperzia serrata-type,huperzia,delete,VACR
+891,Huperzia lucidula-type,huperzia,delete,VACR
+825,Hydrocharitaceae,hydrocharitaceae,delete,AQVP
+601,Hydrocotyle umbellata,hydrocotyle,delete,AQVP
+297,Hydrophyllaceae,hydrophyllaceae,delete,UPHE
+638,Hydrophyllum,hydrophyllum,delete,UPHE
+325,Hymenaea,hymenaea,delete,TRSH
+441,Hypericum,hypericum,delete,UPHE
+405,Hypolepis punctata,hypolepis,delete,VACR
+593,Hyptis,hyptis,delete,TRSH
+99,Ilex,ilex,delete,TRSH
+420,Ilex anomala,ilex,delete,TRSH
+637,Ilex/Nemopanthus,ilex/nemopanthus,delete,TRSH
+789,Ilex/Nemopanthus-type,ilex/nemopanthus-type,delete,TRSH
+508,Illicium,illicium,delete,TRSH
+498,Impatiens,impatiens,delete,UPHE
+60,Indeterminable,indeterminable,delete,UNID
+514,Indeterminable undiff.,indeterminable,delete,UNID
+317,Inga,inga,delete,TRSH
+238,Iris,iris,delete,UPHE
+97,Isoëtes,isoëtes,delete,AQVP
+160,Isoëtes echinospora,isoëtes,delete,AQVP
+164,Isoëtes lacustris,isoëtes,delete,AQVP
+520,Itea,itea,delete,TRSH
+458,Iva,iva,iva,UPHE
+459,Iva annua-type,iva,iva,UPHE
+623,Iva annua,iva,iva,UPHE
+626,Iva undiff.,iva,iva,UPHE
+660,Iva frutescens-type,iva,iva,UPHE
+49,Juglans,juglans,juglans,TRSH
+74,Juglans nigra,juglans,juglans,TRSH
+195,Juglans cinerea,juglans,juglans,TRSH
+502,Juglans undiff.,juglans,juglans,TRSH
+661,Juglans cf. J. nigra,juglans,juglans,TRSH
+774,Juncus,juncus,delete,AQVP
+220,Juniperus,juniperus,delete,TRSH
+196,Juniperus-type,juniperus-type,delete,TRSH
+34,Juniperus/Thuja,juniperus/thuja,delete,TRSH
+361,Justicia,justicia,delete,UPHE
+930,Kallstroemia,kallstroemia,delete,UPHE
+631,Kalmia,kalmia,delete,TRSH
+552,Kochia-type,kochia-type,delete,UPHE
+258,Koenigia islandica,koenigia,koenigia,UPHE
+428,Korthalsella,korthalsella,delete,TRSH
+667,Laguncularia,laguncularia,delete,MANG
+78,Lamiaceae,lamiaceae,lamiaceae,UPHE
+650,Lamiaceae undiff.,lamiaceae,lamiaceae,UPHE
+636,Laportea-type,laportea-type,delete,UPHE
+29,Larix,larix,larix_pseudotsuga,TRSH
+212,Larix laricina,larix,larix_pseudotsuga,TRSH
+15,Larix/Pseudotsuga,larix/pseudotsuga,larix_pseudotsuga,TRSH
+303,Larrea,larrea,larrea,TRSH
+281,Ledum-type,ledum-type,delete,TRSH
+539,Leitneria floridana,leitneria,delete,TRSH
+227,Lemna,lemna,delete,AQVP
+614,Lemna valdiviana,lemna,delete,AQVP
+507,Lemnoideae,lemnoideae,delete,AQVP
+410,Lepisorus thunbergianus,lepisorus,delete,VACR
+145,Liliaceae,liliaceae,liliaceae,UPHE
+719,Liliaceae undiff.,liliaceae,liliaceae,UPHE
+773,Lilium philadelphicum-type,lilium,liliaceae,UPHE
+841,Linaceae,linaceae,delete,UPHE
+318,Lindernia,lindernia,delete,UPHE
+138,Linnaea borealis,linnaea,delete,UPHE
+235,Linum,linum,delete,UPHE
+922,Linum perenne,linum,delete,UPHE
+221,Liquidambar,liquidambar,liquidambar,TRSH
+581,Liquidambar styraciflua,liquidambar,liquidambar,TRSH
+446,Liriodendron,liriodendron,liriodendron,TRSH
+611,Liriodendron tulipifera,liriodendron,liriodendron,TRSH
+237,Lonicera,lonicera,delete,TRSH
+366,Loranthaceae,loranthaceae,delete,TRSH
+387,Loxopterygium,loxopterygium,delete,TRSH
+374,Ludwigia,ludwigia,delete,AQVP
+90,Lycopodiaceae undiff.,lycopodiaceae,delete,VACR
+139,Lycopodiaceae,lycopodiaceae,delete,VACR
+271,Lycopodiella inundata,lycopodiella,delete,VACR
+404,Lycopodiella cernua,lycopodiella,delete,VACR
+88,Lycopodium obscurum,lycopodium,lycopodium,VACR
+94,Lycopodium annotinum,lycopodium,lycopodium,VACR
+96,Lycopodium clavatum,lycopodium,lycopodium,VACR
+182,Lycopodium,lycopodium,lycopodium,VACR
+241,Lycopodium tablets,lycopodium,lycopodium,LABO
+246,Lycopodium spike,lycopodium,lycopodium,LABO
+267,Lycopodium undiff.,lycopodium,lycopodium,VACR
+418,Lycopodium venustulum,lycopodium,lycopodium,VACR
+35,Lycopodium-type,lycopodium-type,lycopodium,VACR
+146,Lycopus,lycopus,delete,UPHE
+222,Lycopus-type,lycopus-type,delete,UPHE
+746,Lysimachia quadriflora-type,lysimachia,delete,UPHE
+619,Lythrum alatum,lythrum,delete,UPHE
+327,Machaerium,machaerium,delete,TRSH
+741,Maclura pomifera-type,maclura,delete,TRSH
+838,Maclura,maclura,delete,TRSH
+443,Magnolia,magnolia,magnoliaceae,TRSH
+645,Maianthemum trifolia-type,maianthemum,delete,UPHE
+326,Malpighiaceae,malpighiaceae,delete,TRSH
+362,Malvaceae,malvaceae,malvaceae,UPHE
+512,Malvaceae sensu stricto,malvaceae,malvaceae,UPHE
+794,Malvaceae undiff.,malvaceae,malvaceae,UPHE
+369,Mandevilla,mandevilla,delete,TRSH
+342,Maripa,maripa,delete,TRSH
+639,Matteuccia,matteuccia,delete,VACR
+272,Matteuccia-type,matteuccia-type,delete,VACR
+350,Mecardonia,mecardonia,delete,UPHE
+628,Medicago sativa,medicago,delete,UPHE
+494,Melaleuca,melaleuca,delete,TRSH
+346,Meliaceae,meliaceae,delete,TRSH
+403,Melicope (type 1),melicope,delete,TRSH
+422,Melicope (type 2),melicope,delete,TRSH
+453,Melilotus,melilotus,delete,UPHE
+526,Melilotus-type,melilotus-type,delete,UPHE
+753,Meliola,meliola,delete,FUNG
+771,Mentzelia,mentzelia,delete,UPHE
+141,Menyanthes trifoliata,menyanthes,delete,AQVP
+248,Menyanthes,menyanthes,delete,AQVP
+409,Metrosideros-type,metrosideros-type,delete,TRSH
+287,Micranthes hieraciifolia-type,micranthes,delete,UPHE
+644,Microsphere suspension,microsphere,delete,LABO
+635,Microspheres,microspheres,delete,LABO
+573,Mikania scandens,mikania,delete,UPHE
+330,Mimosa,mimosa,delete,TRSH
+457,mimosoid clade,mimosoid,delete,TRSH
+772,Momipites,momipites,delete,TRSH
+168,Monactinus simplex,monactinus,delete,ALGA
+70,Moraceae,moraceae,moraceae,TRSH
+567,Morella cerifera,morella,delete,TRSH
+191,Morus,morus,moraceae,TRSH
+56,Myrica,myrica,myricaceae,TRSH
+254,Myrica gale,myrica,myricaceae,TRSH
+429,Myrica-type,myrica-type,myricaceae,TRSH
+6,Myricaceae,myricaceae,myricaceae,TRSH
+119,Myriophyllum sibiricum-type,myriophyllum,delete,AQVP
+136,Myriophyllum,myriophyllum,delete,AQVP
+314,Myristicaceae,myristicaceae,delete,TRSH
+363,Myrsine,myrsine,delete,TRSH
+801,Myrsinoideae,myrsinoideae,delete,UPHE
+331,Myrtaceae,myrtaceae,delete,TRSH
+863,Myrtaceae undiff.,myrtaceae,delete,TRSH
+194,Nemopanthus,nemopanthus,delete,TRSH
+814,Neurospora,neurospora,delete,FUNG
+32,Nuphar,nuphar,delete,AQVP
+926,Nyctaginaceae,nyctaginaceae,delete,UPHE
+25,Nymphaea,nymphaea,delete,AQVP
+561,Nymphaea odorata,nymphaea,delete,AQVP
+839,Nymphaea (22-28 µm),nymphaea,delete,AQVP
+840,Nymphaea (40 µm),nymphaea,delete,AQVP
+444,Nymphaeaceae undiff.,nymphaeaceae,delete,AQVP
+899,Nymphaeaceae,nymphaeaceae,delete,AQVP
+869,Nymphoides,nymphoides,delete,AQVP
+448,Nyssa,nyssa,nyssa,TRSH
+744,Oenothera,oenothera,delete,UPHE
+859,Oleaceae undiff.,oleaceae,delete,TRSH
+260,Onagraceae,onagraceae,onagraceae,UPHE
+866,Ophioglossum,ophioglossum,delete,VACR
+729,Opuntia,opuntia,delete,SUCC
+843,Orchidaceae,orchidaceae,delete,UPHE
+100,Osmunda,osmunda,osmundaceae,VACR
+582,Osmunda regalis,osmunda,osmundaceae,VACR
+684,Osmunda (type 1),osmunda,osmundaceae,VACR
+690,Osmunda (type 2),osmunda,osmundaceae,VACR
+693,Osmunda (verrucate),osmunda,osmundaceae,VACR
+898,Osmunda (baculate),osmunda,osmundaceae,VACR
+67,Osmundaceae,osmundaceae,osmundaceae,VACR
+606,Osmundastrum cinnamomeum,osmundastrum,osmundaceae,VACR
+86,Ostrya,ostrya,ostrya_carpinus,TRSH
+625,Ostrya-type,ostrya-type,ostrya_carpinus,TRSH
+1,Ostrya/Carpinus,ostrya/carpinus,ostrya_carpinus,TRSH
+649,Other plants,other,delete,UNID
+698,Ovoidites,ovoidites,delete,ALGA
+752,Oxalis,oxalis,delete,UPHE
+121,Oxyria digyna,oxyria,rumex_oxyria,UPHE
+266,Oxyria,oxyria,rumex_oxyria,UPHE
+284,Papaver,papaver,papaveraceae,UPHE
+844,Papaveraceae,papaveraceae,papaveraceae,UPHE
+306,Parkinsonia,parkinsonia,delete,TRSH
+137,Parnassia,parnassia,delete,UPHE
+496,Parthenocissus,parthenocissus,delete,TRSH
+356,Passiflora,passiflora,delete,TRSH
+349,Paullinia,paullinia,delete,TRSH
+89,Pediastrum,pediastrum,delete,ALGA
+170,Pediastrum angulosum,pediastrum,delete,ALGA
+175,Pediastrum duplex,pediastrum,delete,ALGA
+290,Pediastrum longicorne,pediastrum,delete,ALGA
+291,Pediastrum undiff.,pediastrum,delete,ALGA
+197,Pedicularis,pedicularis,pedicularis,UPHE
+589,Persea borbonia,persea,delete,TRSH
+228,Persicaria lapathifolia,persicaria,delete,UPHE
+232,Persicaria amphibia,persicaria,delete,UPHE
+651,Persicaria lapathifolia-type,persicaria,delete,UPHE
+662,Persicaria,persicaria,delete,UPHE
+701,Persicaria maculosa,persicaria,delete,UPHE
+381,Petiveria,petiveria,delete,UPHE
+748,Phlox,phlox,delete,UPHE
+846,Phragmites (pore <2.5 µm),phragmites,delete,AQVP
+597,Phyllanthus tenellus,phyllanthus,delete,UPHE
+10,Picea,picea,picea,TRSH
+73,Picea mariana,picea,picea,TRSH
+202,Picea glauca-type,picea,picea,TRSH
+203,Picea mariana-type,picea,picea,TRSH
+206,Picea undiff.,picea,picea,TRSH
+245,Picea glauca,picea,picea,TRSH
+630,Picea rubens-type,picea,picea,TRSH
+433,Pilea,pilea,delete,UPHE
+640,Pilea-type,pilea-type,delete,UPHE
+715,Pinaceae undiff.,pinaceae,delete,TRSH
+790,Pinaceae (vesiculate) undiff.,pinaceae,delete,TRSH
+11,Pinus,pinus,pinus,TRSH
+20,Pinus subg. Pinus,pinus,pinus,TRSH
+71,Pinus subg. Strobus,pinus,pinus,TRSH
+91,Pinus undiff.,pinus,pinus,TRSH
+213,Pinus strobus,pinus,pinus,TRSH
+214,Pinus banksiana/P. resinosa,pinus,pinus,TRSH
+255,Pinus banksiana,pinus,pinus,TRSH
+544,Pinus edulis-type,pinus,pinus,TRSH
+550,Pinus subg. Strobus undiff.,pinus,pinus,TRSH
+633,Pinus strobus-type,pinus,pinus,TRSH
+775,Pinus subsect. Cembroides,pinus,pinus,TRSH
+776,Pinus ponderosa,pinus,pinus,TRSH
+782,Pinus contorta-type,pinus,pinus,TRSH
+783,Pinus jeffreyi/P. ponderosa/P. coulteri-type,pinus,pinus,TRSH
+879,Pinus flexilis-type,pinus,pinus,TRSH
+907,Pinus subg. Strobus (large),pinus,pinus,TRSH
+337,Piper,piper,delete,TRSH
+406,Pityrogramma-type,pityrogramma-type,delete,VACR
+823,Planera,planera,delete,TRSH
+81,Plantaginaceae,plantaginaceae,plantaginaceae,UPHE
+58,Plantago,plantago,plantaginaceae,UPHE
+200,Plantago major,plantago,plantaginaceae,UPHE
+296,Plantago canescens,plantago,plantaginaceae,UPHE
+466,Plantago lanceolata,plantago,plantaginaceae,UPHE
+467,Plantago undiff.,plantago,plantaginaceae,UPHE
+888,Plantago major-type,plantago,plantaginaceae,UPHE
+895,Plantago lanceolata-type,plantago,plantaginaceae,UPHE
+53,Platanus,platanus,platanus,TRSH
+816,Pleospora,pleospora,delete,FUNG
+599,Pluchea odorata,pluchea,delete,AQVP
+2,Poaceae,poaceae,poaceae,UPHE
+454,Poaceae undiff.,poaceae,poaceae,UPHE
+455,Poaceae (Cerealia),poaceae,poaceae,UPHE
+575,"Poaceae (flat pore, 10-15 µm)",poaceae,poaceae,UPHE
+579,"Poaceae (aspidate pore, 20-25 µm)",poaceae,poaceae,UPHE
+583,"Poaceae (flat pore, 20-25 µm)",poaceae,poaceae,UPHE
+584,"Poaceae (flat pore, >30 µm)",poaceae,poaceae,UPHE
+604,"Poaceae (aspidate pore, >30 µm)",poaceae,poaceae,UPHE
+610,"Poaceae (aspidate pore, 10-15 µm)",poaceae,poaceae,UPHE
+826,Poaceae (36-40 µm),poaceae,poaceae,UPHE
+827,Poaceae (45-60 µm),poaceae,poaceae,UPHE
+830,Poaceae (31-35 µm),poaceae,poaceae,UPHE
+831,Poaceae (26-30 µm),poaceae,poaceae,UPHE
+832,Poaceae (<20 µm),poaceae,poaceae,UPHE
+833,Poaceae (20-25 µm),poaceae,poaceae,UPHE
+537,Podospora,podospora,delete,FUNG
+187,Polemoniaceae,polemoniaceae,polemoniaceae,UPHE
+286,Polemonium,polemonium,delete,UPHE
+204,Pollen concentration,pollen,delete,LABO
+364,Polygala,polygala,delete,UPHE
+442,Polygalaceae,polygalaceae,delete,UPHE
+48,Polygonaceae undiff.,polygonaceae,polygonaceae,UPHE
+52,Polygonaceae,polygonaceae,polygonaceae,UPHE
+123,Polygonum sensu lato,polygonum,polygonaceae,UPHE
+283,Polygonum maritimum,polygonum,polygonaceae,UPHE
+722,Polygonum ramosissimum-type,polygonum,polygonaceae,UPHE
+759,Polygonum aviculare-type,polygonum,polygonaceae,UPHE
+824,Polygonum,polygonum,polygonaceae,UPHE
+915,Polygonum douglasii-type,polygonum,polygonaceae,UPHE
+66,Polypodiaceae,polypodiaceae,polypodiaceae,VACR
+243,Polypodiaceae undiff.,polypodiaceae,polypodiaceae,VACR
+476,Polypodiales (trilete),polypodiales,delete,VACR
+479,Polypodiales (monolete),polypodiales,delete,VACR
+143,Polypodiophyta undiff.,polypodiophyta,delete,VACR
+147,Polypodiophyta,polypodiophyta,delete,VACR
+436,"Polypodiophyta (monolete, psilate) undiff.",polypodiophyta,delete,VACR
+663,Polypodiophyta (monolete),polypodiophyta,delete,VACR
+942,Polypodiophyta (trilete),polypodiophyta,delete,VACR
+188,Polypodium,polypodium,polypodiaceae,VACR
+413,Polypodium pellucidum-type,polypodium,polypodiaceae,VACR
+679,Polypodium (type 1),polypodium,polypodiaceae,VASC
+681,Polypodium (type 2),polypodium,polypodiaceae,VASC
+712,Polypodium undiff.,polypodium,polypodiaceae,VACR
+935,Polypodium sp.,polypodium,polypodiaceae,VACR
+860,Polystichum,polystichum,delete,VACR
+889,Pontederia,pontederia,delete,AQVP
+445,Pontederiaceae,pontederiaceae,delete,AQVP
+57,Populus,populus,populus,TRSH
+543,Populus balsamifera-type,populus,populus,TRSH
+553,Populus tremuloides-type,populus,populus,TRSH
+736,Populus undiff.,populus,populus,TRSH
+867,Populus tremuloides,populus,populus,TRSH
+857,Populus/Cyperaceae,populus/cyperaceae,delete,SEED
+875,Portulaca,portulaca,delete,UPHE
+373,Portulacaceae,portulacaceae,delete,UPHE
+135,Potamogeton,potamogeton,delete,AQVP
+130,Potamogeton/Triglochin,potamogeton/triglochin,delete,AQVP
+110,Potamogetonaceae,potamogetonaceae,delete,AQVP
+632,Potamogetonaceae undiff.,potamogetonaceae,delete,AQVP
+124,Potentilla,potentilla,potentilla,UPHE
+646,Potentilla-type,potentilla-type,potentilla,UPHE
+847,Primula,primula,primulaceae,UPHE
+450,Primulaceae,primulaceae,primulaceae,UPHE
+397,Prosopis,prosopis,prosopis,TRSH
+858,Prosopis-type,prosopis-type,prosopis,TRSH
+320,Protium,protium,delete,TRSH
+176,Prunus pensylvanica,prunus,delete,TRSH
+720,Prunus-type,prunus-type,delete,TRSH
+465,Prunus/Sorbus,prunus/sorbus,delete,TRSH
+156,Pseudopediastrum integrum,pseudopediastrum,delete,ALGA
+166,Pseudopediastrum kawraiskyi,pseudopediastrum,delete,ALGA
+167,Pseudopediastrum boryanum,pseudopediastrum,delete,ALGA
+289,Pseudopediastrum brevicorne,pseudopediastrum,delete,ALGA
+906,Pseudoschizaea,pseudoschizaea,delete,ACRI
+470,Pseudotsuga,pseudotsuga,larix_pseudotsuga,TRSH
+914,Pseudotsuga menziesii,pseudotsuga,larix_pseudotsuga,TRSH
+355,Psychotria,psychotria,delete,TRSH
+69,Pteridium,pteridium,pteridium,VACR
+742,Pteridium aquilinum,pteridium,pteridium,VACR
+211,Pteridophyta undiff.,pteridophyta,delete,VACR
+216,Pteridophyta,pteridophyta,delete,VACR
+415,Pteris excelsa-type,pteris,delete,VACR
+615,Pteris vittata,pteris,delete,VACR
+382,Pterocarpus,pterocarpus,delete,TRSH
+462,Pyrus-type,pyrus-type,delete,TRSH
+9,Quercus,quercus,quercus,TRSH
+683,Quercus (type 1),quercus,quercus,TRSH
+692,Quercus (type 2),quercus,quercus,TRSH
+786,Quercus undiff.,quercus,quercus,TRSH
+787,Quercus chrysolepis,quercus,quercus,TRSH
+785,Quercus/Cercocarpus,quercus/cercocarpus,delete,TRSH
+118,Ranunculaceae,ranunculaceae,ranunculaceae,UPHE
+193,Ranunculaceae undiff.,ranunculaceae,ranunculaceae,UPHE
+153,Ranunculus,ranunculus,ranunculaceae,UPHE
+723,Ranunculus aquatilis-type,ranunculus,ranunculaceae,AQVP
+868,Ranunculus flabellaris-type,ranunculus,ranunculaceae,AQVP
+704,Rapanea,rapanea,delete,TRSH
+897,Rhabdadenia,rhabdadenia,delete,UPHE
+276,Rhamnaceae,rhamnaceae,rhamnaceae_vitaceae,TRSH
+804,Rhamnaceae undiff.,rhamnaceae,rhamnaceae_vitaceae,TRSH
+41,Rhamnaceae/Vitaceae,rhamnaceae/vitaceae,rhamnaceae_vitaceae,TRSH
+497,Rhamnaceae/Vitaceae undiff.,rhamnaceae/vitaceae,rhamnaceae_vitaceae,TRSH
+201,Rhamnus,rhamnus,rhamnaceae_vitaceae,TRSH
+490,Rhizophora,rhizophora,delete,MANG
+154,Rhododendron subsect. Ledum/Chamaedaphne calyculata,rhododendron,delete,TRSH
+177,Rhus,rhus,delete,TRSH
+791,Rhus/Toxicodendron,rhus/toxicodendron,delete,TRSH
+559,Rhynchospora colorata,rhynchospora,delete,AQVP
+802,Ribes,ribes,delete,TRSH
+929,Rorippa,rorippa,delete,AQVP
+30,Rosaceae,rosaceae,rosaceae,UPHE
+44,Rosaceae undiff.,rosaceae,rosaceae,UPHE
+766,Rosaceae cf. Amelanchier,rosaceae,rosaceae,TRSH
+805,Rosaceae (type 3),rosaceae,rosaceae,UPHE
+185,Rubiaceae,rubiaceae,rubiaceae,TRSH
+510,Rubiaceae undiff.,rubiaceae,rubiaceae,TRSH
+79,Rubus,rubus,rubus,TRSH
+85,Rubus chamaemorus,rubus,rubus,TRSH
+33,Rumex,rumex,rumex_oxyria,UPHE
+158,Rumex cf. R. acetosella,rumex,rumex_oxyria,UPHE
+765,Rumex mexicanus-type,rumex,rumex_oxyria,UPHE
+768,Rumex undiff.,rumex,rumex_oxyria,UPHE
+77,Rumex/Oxyria,rumex/oxyria,rumex_oxyria,UPHE
+233,Ruppia,ruppia,delete,AQVP
+910,Rutaceae,rutaceae,delete,TRSH
+666,Sabal,sabal,delete,PALM
+375,Sabicea,sabicea,delete,TRSH
+411,Sadleria,sadleria,delete,VACR
+128,Sagittaria,sagittaria,delete,AQVP
+384,Salicaceae,salicaceae,delete,TRSH
+675,Salicornia-type,salicornia-type,delete,UPHE
+43,Salix,salix,salix,TRSH
+563,Salix caroliniana,salix,salix,TRSH
+653,Salix undiff.,salix,salix,TRSH
+499,Salsola,salsola,delete,UPHE
+209,Sambucus,sambucus,delete,TRSH
+600,Sambucus canadensis,sambucus,delete,TRSH
+242,Sample quantity,sample,delete,LABO
+42,Sanguisorba,sanguisorba,sanguisorba,UPHE
+161,Sanguisorba canadensis,sanguisorba,sanguisorba,UPHE
+341,Sapium,sapium,delete,TRSH
+371,Sapotaceae,sapotaceae,delete,TRSH
+125,Sarcobatus vermiculatus,sarcobatus,sarcobatus,TRSH
+189,Sarcobatus,sarcobatus,sarcobatus,TRSH
+249,Sarracenia,sarracenia,delete,AQVP
+608,Saururus cernuus,saururus,delete,UPHE
+945,Saussurea,saussurea,delete,UPHE
+265,Saxifraga oppositifolia,saxifraga,saxifragaceae,UPHE
+282,Saxifraga tricuspidata,saxifraga,saxifragaceae,UPHE
+285,Saxifraga hieraciifolia,saxifraga,saxifragaceae,UPHE
+292,Saxifraga cernua-type,saxifraga,saxifragaceae,UPHE
+293,Saxifraga oppositifolia-type,saxifraga,saxifragaceae,UPHE
+943,Saxifraga cernua,saxifraga,saxifragaceae,UPHE
+527,Saxifraga-type,saxifraga-type,saxifragaceae,UPHE
+120,Saxifragaceae,saxifragaceae,saxifragaceae,UPHE
+269,Saxifragaceae undiff.,saxifragaceae,saxifragaceae,UPHE
+432,Scaevola,scaevola,delete,TRSH
+587,Schinus terebinthifolius,schinus,delete,TRSH
+612,Schoenoplectus tabernaemontani,schoenoplectus,delete,AQVP
+947,Scrophularia,scrophularia,scrophulariaceae,UPHE
+778,Scrophulariaceae,scrophulariaceae,scrophulariaceae,UPHE
+545,Secale-type,secale-type,delete,UPHE
+55,Selaginella selaginoides,selaginella,selaginella,VACR
+115,Selaginella,selaginella,selaginella,VACR
+148,Selaginella densa,selaginella,selaginella,VACR
+149,Selaginella sibirica,selaginella,selaginella,VACR
+435,Selaginella deflexa,selaginella,selaginella,VACR
+548,Selaginella densa-type,selaginella,selaginella,VACR
+659,Serenoa,serenoa,delete,PALM
+335,Serjania,serjania,delete,TRSH
+609,Sesbania,sesbania,delete,UPHE
+51,Shepherdia,shepherdia,shepherdia,TRSH
+142,Shepherdia canadensis,shepherdia,shepherdia,TRSH
+229,Shepherdia argentea,shepherdia,shepherdia,TRSH
+796,Sidalcea-type,sidalcea-type,delete,UPHE
+862,Simmondsia,simmondsia,delete,TRSH
+389,Solanaceae,solanaceae,delete,UPHE
+307,Solanum,solanum,delete,UPHE
+728,Solanum rostratum,solanum,delete,UPHE
+621,Sonchus oleraceus,sonchus,delete,UPHE
+112,Sparganium,sparganium,delete,AQVP
+116,Sparganium-type,sparganium-type,delete,AQVP
+333,Spermacoce,spermacoce,delete,UPHE
+31,Spermatophyta undiff. (trees),spermatophyta,delete,TRSH
+190,Spermatophyta undiff. (aquatics),spermatophyta,delete,AQVP
+205,Spermatophyta undiff. (shrubs),spermatophyta,delete,TRSH
+247,Spermatophyta undiff. (herbs),spermatophyta,delete,SEED
+253,Spermatophyta undiff.,spermatophyta,delete,SEED
+654,Spermatophyta undiff. (trees/shrubs),spermatophyta,delete,TRSH
+671,Spermatophyta (monocolpate) undiff.,spermatophyta,delete,SEED
+672,"Spermatophyta (monocolpate, type 3)",spermatophyta,delete,SEED
+709,Spermatophyta (monocolpate),spermatophyta,delete,SEED
+302,Sphaeralcea,sphaeralcea,delete,UPHE
+37,Sphagnum,sphagnum,sphagnum,AQBR
+944,Spiraea,spiraea,delete,TRSH
+541,Spiraea-type,spiraea-type,delete,TRSH
+535,Sporormiella,sporormiella,delete,FUNG
+842,Sporormiella (15×7 µm),sporormiella,delete,FUNG
+848,Sporormiella (17×12 µm),sporormiella,delete,FUNG
+850,Sporormiella (18×15 µm),sporormiella,delete,FUNG
+851,Sporormiella (17×17 µm),sporormiella,delete,FUNG
+853,Sporormiella (20×11 µm),sporormiella,delete,FUNG
+822,Stachys,stachys,delete,UPHE
+641,Stachys-type,stachys-type,delete,UPHE
+294,Stauridium tetras,stauridium,delete,ALGA
+396,Sterculioideae,sterculioideae,delete,TRSH
+547,Stuckenia,stuckenia,delete,AQVP
+236,Symphoricarpos,symphoricarpos,delete,TRSH
+921,Symphoricarpos oreophilus,symphoricarpos,delete,TRSH
+738,Symphoricarpos-type,symphoricarpos-type,delete,TRSH
+731,Tamarix,tamarix,delete,TRSH
+845,Taraxacum,taraxacum,delete,UPHE
+449,Taxodium,taxodium,taxodium,TRSH
+591,Taxodium distichum,taxodium,taxodium,TRSH
+219,Taxus,taxus,taxus,TRSH
+45,Thalictrum,thalictrum,thalictrum,UPHE
+634,Thelypteris palustris,thelypteris,delete,VACR
+383,Theobroma,theobroma,delete,TRSH
+186,Thuja,thuja,delete,TRSH
+892,Thuja-type,thuja-type,delete,TRSH
+932,Tidestromia,tidestromia,delete,UPHE
+82,Tilia,tilia,tilia,TRSH
+521,Tillandsia,tillandsia,delete,UPHE
+852,Tilletia,tilletia,delete,FUNG
+815,Torula,torula,delete,FUNG
+313,Tournefortia,tournefortia,delete,TRSH
+385,Tovomita,tovomita,delete,TRSH
+874,Tracheophyta undiff.,tracheophyta,delete,VASC
+336,Trema,trema,delete,TRSH
+564,Trema micrantha,trema,delete,TRSH
+358,Trichilia,trichilia,delete,TRSH
+618,Trichostema dichotomum,trichostema,delete,UPHE
+451,Trifolium,trifolium,delete,UPHE
+546,Trifolium repens-type,trifolium,delete,UPHE
+733,Trifolium pratense,trifolium,delete,UPHE
+904,Trifolium-type,trifolium-type,delete,UPHE
+818,Triglochin,triglochin,delete,AQVP
+273,Triletes undiff.,triletes,delete,PTER
+390,Triplaris,triplaris,delete,TRSH
+551,Triticum-type,triticum-type,delete,UPHE
+14,Tsuga,tsuga,tsuga,TRSH
+17,Tsuga mertensiana,tsuga,tsuga,TRSH
+21,Tsuga heterophylla,tsuga,tsuga,TRSH
+256,Tsuga canadensis,tsuga,tsuga,TRSH
+111,Typha,typha,delete,AQVP
+131,Typha latifolia,typha,delete,AQVP
+571,Typha domingensis,typha,delete,AQVP
+793,Typha (monad),typha,delete,AQVP
+861,Typha latifolia-type,typha,delete,AQVP
+882,Typha (tetrad),typha,delete,AQVP
+901,Typha angustifolia/Sparganium,typha,delete,AQVP
+39,Typha/Sparganium,typha/sparganium,delete,AQVP
+464,Typha/Sparganium undiff.,typha/sparganium,delete,AQVP
+894,Typhaceae,typhaceae,delete,AQVP
+487,Ulmaceae cf. Planera aquatica,ulmaceae,delete,TRSH
+26,Ulmus,ulmus,ulmus,TRSH
+607,Ulmus alata,ulmus,ulmus,TRSH
+664,Ulmus-type,ulmus-type,ulmus,TRSH
+59,Unknown,unknown,delete,UNID
+102,Unknown (monolete) undiff.,unknown,delete,UNID
+104,Unknown (trilete) undiff.,unknown,delete,UNID
+178,Unknown undiff.,unknown,delete,UNID
+251,Unknown (pre-Quaternary),unknown,delete,ANAC
+288,Unknown (trilete),unknown,delete,UNID
+407,"Unknown (type 1, trilete)",unknown,delete,UNID
+421,"Unknown (trilete, psilate)",unknown,delete,UNID
+437,"Unknown (type 17, trilete)",unknown,delete,UNID
+438,"Unknown (type 19, trilete)",unknown,delete,UNID
+534,Unknown (triporate),unknown,delete,UNID
+569,Unknown (large sphere/oval),unknown,delete,UNID
+616,Unknown (pentaporate),unknown,delete,UNID
+620,Unknown (tetraporate),unknown,delete,UNID
+688,Unknown (triporate) undiff.,unknown,delete,UNID
+697,"Unknown (inaperturate, granular)",unknown,delete,UNID
+726,Unknown (monolete),unknown,delete,UNID
+878,"Unknown (monolete, psilate)",unknown,delete,UNID
+881,"Unknown (trilete, perine)",unknown,delete,UNID
+900,Unknown (type A),unknown,delete,UNID
+940,Unknown (tricolpate),unknown,delete,UNID
+941,Unknown (tricolporate),unknown,delete,UNID
+162,Unknown/Indeterminable,unknown/indeterminable,delete,UNID
+215,Urtica,urtica,urticaceae,UPHE
+210,Urtica-type,urtica-type,urticaceae,UPHE
+150,Urticaceae,urticaceae,urticaceae,UPHE
+426,Urticaceae undiff.,urticaceae,urticaceae,UPHE
+323,Urticaceae/Moraceae,urticaceae/moraceae,delete,TRSH
+820,Ustulina,ustulina,delete,FUNG
+230,Utricularia,utricularia,delete,AQVP
+76,Vaccinium,vaccinium,delete,TRSH
+171,Vaccinium-type,vaccinium-type,delete,TRSH
+884,Valeriana,valeriana,delete,UPHE
+836,Valerianella,valerianella,delete,UPHE
+934,Valerianoideae,valerianoideae,delete,UPHE
+923,Varia,varia,delete,UNID
+764,Verbenaceae,verbenaceae,delete,UPHE
+133,Viburnum,viburnum,delete,TRSH
+767,Viburnum opulus-type,viburnum,delete,TRSH
+642,Vicia-type,vicia-type,delete,UPHE
+837,Viola,viola,delete,UPHE
+757,Violaceae,violaceae,delete,UPHE
+345,Virola,virola,delete,TRSH
+343,Vitex,vitex,delete,TRSH
+370,Vitis,vitis,rhamnaceae_vitaceae,TRSH
+855,Vitis-type,vitis-type,rhamnaceae_vitaceae,TRSH
+523,Woodsia,woodsia,delete,VACR
+184,Xanthium,xanthium,xanthium,UPHE
+893,Xanthium-type,xanthium-type,xanthium,UPHE
+927,Yucca,yucca,delete,SUCC
+311,Zanthoxylum,zanthoxylum,delete,TRSH
+452,Zea,zea,delete,UPHE
+648,Zea mays,zea,delete,UPHE
+725,Zigadenus,zigadenus,delete,UPHE

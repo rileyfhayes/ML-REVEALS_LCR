@@ -1,0 +1,17 @@
+depositionalenvironment,include
+Bog,FALSE
+Mire,FALSE
+Palustrine,FALSE
+Kettle Lake,TRUE
+Glacial Origin Lake,TRUE
+Glacial Scour Lake,TRUE
+Natural Lake,TRUE
+Lacustrine,TRUE
+Natural Lake,TRUE
+Swamp,FALSE
+Reservoir,TRUE
+Oxbow Lake,TRUE
+Cirque Lake,TRUE
+Vernal Pool,FALSE
+Moss Polster,FALSE
+Unknown,TRUE

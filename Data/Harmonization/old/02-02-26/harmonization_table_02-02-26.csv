@@ -1,0 +1,110 @@
+neotoma_names,taxon_name
+Abies,abies
+Acer,acer
+Acer negundo,acer
+Acer pensylvanicum,acer
+Acer rubrum,acer
+Acer saccharinum,acer
+Acer saccharum,acer
+Acer saccharum-type,acer
+Acer spicatum,acer
+Acer undiff.,acer
+Alnus,alnus
+Alnus incana,alnus
+Alnus incana-type,alnus
+Alnus undiff.,alnus
+Alnus viridis,alnus
+Alnus viridis subsp. crispa,alnus
+Aquifoliaceae,delete
+Arceuthobium,delete
+Arceuthobium/Loranthaceae,delete
+Betula,betula
+Betulaceae undiff.,delete
+Caprifoliaceae,delete
+Caprifoliaceae sensu lato,delete
+Carpinus,delete
+Carya,carya
+Castanea,castanea
+Ceanothus,delete
+Celtis,celtis
+Cephalanthus,cephalanthus
+Chamaecyparis,delete
+Clethra,celthra
+Cornus,cornus
+Corylus,corylus
+Cupressaceae,delete
+Cupressaceae undiff.,delete
+Cupressaceae/Taxaceae,delete
+Elaeagnus,delete
+Ephedra,delete
+Ericaceae,delete
+Fagus,fagus
+Fraxinus,fraxinus
+Fraxinus (tetracolpate),fraxinus
+Fraxinus (tricolpate),fraxinus
+Fraxinus americana,fraxinus
+Fraxinus nigra,fraxinus
+Fraxinus nigra-type,fraxinus
+Fraxinus pennsylvanica,fraxinus
+Fraxinus pennsylvanica/F. americana-type,fraxinus
+Fraxinus pennsylvanica-type,fraxinus
+Fraxinus undiff.,fraxinus
+Hamamelis,delete
+Hudsonia,delete
+Ilex,ilex
+Juglans,juglans
+Juglans cinerea,juglans
+Juglans nigra,juglans
+Juglans undiff.,juglans
+Juniperus,juniperus
+Juniperus/Thuja,juniperus
+Juniperus-type,juniperus
+Larix,larix
+Larix/Pseudotsuga,larix
+Liquidambar,liquidambar
+Liriodendron,delete
+mimosoid clade,delete
+Moraceae,delete
+Morus,morus
+Myrica,myrica
+Myrica/Comptonia peregrina,myrica
+Myricaceae,delete
+Nemopanthus,delete
+Nyssa,nyssa
+Ostrya/Carpinus,ostrya
+Ostrya-type,ostrya
+Parthenocissus,parthenocissus
+Picea,picea
+Picea undiff.,picea
+Pinus,pinus
+Pinus strobus,pinus
+Pinus subg. Pinus,pinus
+Pinus subg. Strobus,pinus
+Pinus undiff.,pinus
+Platanus,platanus
+Populus,populus
+Populus tremuloides,populus
+Prunus/Sorbus,prunus
+Pyrus-type,delete
+Quercus,quercus
+Rhamnaceae,delete
+Rhamnaceae/Vitaceae,delete
+Rhamnaceae/Vitaceae undiff.,delete
+Rhamnus/Vitis,delete
+Rhus,rhus
+Rubiaceae,delete
+Rubus,delete
+Salix,salix
+Sambucus,sambucus
+Sarcobatus,delete
+Sarcobatus vermiculatus,delete
+Spermatophyta undiff. (shrubs),delete
+Spermatophyta undiff. (trees),delete
+Spiraea-type,delete
+Taxus,delete
+Thuja-type,delete
+Tilia,tilia
+Tsuga,tsuga
+Ulmus,ulmus
+Viburnum,viburnum
+Vitis,vitis
