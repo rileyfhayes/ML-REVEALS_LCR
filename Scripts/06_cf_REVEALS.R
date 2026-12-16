@@ -2,8 +2,6 @@
 # THEN aggregates REVEALS estimates & associated cover for individual lakes based on a 50 km grid
 # each point in final prediction vs. true cover plot is thus a grid cell, not an indivdiual REVEALS prediction
 
-# I've copied this script from Riley_REVEALS directory in order to have everything for Paper0 associated with a single working directory and Rproj
-
 ### ------------------------------------------------------------------------------------------------------ ###
 ### ------------------------------------------------ CONFIG ---------------------------------------------- ###
 ### ------------------------------------------------------------------------------------------------------ ###
