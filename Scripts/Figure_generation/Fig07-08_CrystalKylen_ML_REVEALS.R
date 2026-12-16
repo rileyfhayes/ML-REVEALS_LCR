@@ -19,6 +19,7 @@ loadfonts(device = 'win')
 
 # Load configuration
   source('./Scripts/00_modernPollen_config.R')  
+  source('./Scripts/Functions/utils/XGB_covrScale.R')
 
 # set font and size for plots
   curr_font = 'Arial'
@@ -39,7 +40,7 @@ loadfonts(device = 'win')
   use_CrystalKylen_summerPal = TRUE
   
   CrystalKylen_summerPal = c(tol(n = 8), 'white')
-  names(CrystalKylen_summerPal) = c('picea','carya','quercus', 'ulmus', 'artemisia', 'fraxinus', 'acer', 'betula','chenopodiaceae_amaranthaceae')
+  names(CrystalKylen_summerPal) = c('picea','carya','quercus', 'ulmus', 'artemisia', 'fraxinus', 'acer', 'salix', 'corylus')
 
 # add Pleistocene-Holocene boundary to add as a visual guide on plots?
   shade_Pleist = TRUE
@@ -48,7 +49,7 @@ loadfonts(device = 'win')
   alpha_Pleist = 0.15
 
 # path for outputs
-  plot_out_path = './Plots/Paper0_plots/Figures7-8_CrystalKylen_ML_REVEALS/'  
+  plot_out_path = './Plots/Figures7-8/Figures7-8_CrystalKylen_ML_REVEALS/'  
   
 # paths to data
   ML_pred_path = './Data/Fossil_pollen/'
@@ -228,8 +229,8 @@ loadfonts(device = 'win')
   # calculate SHAP score
     if(calculate_SHAP == TRUE){
       # this is using package iml
-      predictor = Predictor$new(XGB_model_final, data = as.data.frame(X),
-                                y = as.data.frame(y))
+      #predictor = Predictor$new(XGB_model_final, data = as.data.frame(X),
+                              #  y = as.data.frame(y))
       
       #shap_len = length(unique(intrpS_basic_dat$sample_id)) 
       shap_len = length(unique(intrpS_full_dat$sample_id)) 
@@ -245,18 +246,29 @@ loadfonts(device = 'win')
       foreach::getDoParWorkers() #check available registered cores  
       
     # sample.size = 1000 appears to yield convergent results across independent repeats of calculation
-    shap_out = foreach(io = 1:shap_len ) %dopar% { # note: adding 1 to sample.size linearly increases duration of computation by ~0.12 seconds
+    shap_out = foreach(io = 1:shap_len ) %dopar% {
+      set.seed(9006) # set seed within each worker
+      
+      predictor = iml::Predictor$new(XGB_model_final,
+                                     data = as.data.frame(X),
+                                     y = as.data.frame(y),
+                                     predict.function = function(model, newdata){
+                                       preds = predict(model, newdata)
+                                       preds_rs = t(apply(preds, MARGIN = 1, XGB_covrScale))
+                                       return( preds_rs ) })
+      
       shapley_io = iml::Shapley$new(predictor, x.interest = as.data.frame(intrpS_ML_dat_alignd[io, ]), sample.size = 1000)
       
       id = unique(intrpS_ML_dat$sample_id)[io]
       sampl_id = rep(id, ncol(X) * ncol(y)) # repeat for each pollen taxon for each cover type
-      return(cbind(sampl_id, shapley_io$results)) # hmm, this doesn't have a column identifying the sample; is that important?
+      return(cbind(sampl_id, shapley_io$results)) 
     }
       shaps = rbindlist(shap_out)
-      saveRDS(shaps, file = paste0(plot_out_path, site_nam, '_', focalSite_id, '_SHAP.rds'))
+      #saveRDS(shaps, file = paste0(plot_out_path, site_nam, '_', focalSite_id, '_SHAP.rds'))
+      saveRDS(shaps, file = paste0(plot_out_path, site_nam, '_', focalSite_id, '_SHAP_', format(Sys.time(), "%d-%b-%Y %H.%M"), '.rds'))
     
     } else { 
-      shaps = readRDS(paste0(plot_out_path, list.files(plot_out_path, pattern = paste0(site_nam, '_', focalSite_id, '_SHAP')) ))
+      shaps = readRDS(paste0(plot_out_path, list.files(plot_out_path, pattern = paste0(site_nam, '_', focalSite_id, '_SHAP_')) ))
     }  
     
     # shut down cluster
@@ -368,7 +380,7 @@ loadfonts(device = 'win')
                       geom_hline(yintercept = 0) +
                       guides(fill = guide_legend(nrow = 1)) +
                       xlab('Age (years BP)') +
-                      ylab(paste0(gh, ' SHAP Score')) +
+                      ylab(paste0(gh, ' SHAP value')) +
                       theme(text = element_text(family = curr_font, size = curr_font_size),
                             legend.position = 'bottom')
     
@@ -465,7 +477,8 @@ if(focalSite_id == 15886){
     
   # maximum sum of XGBoost secondary categories in entire record
     xgb_secondary_sums = intrpS_full_dat %>% filter(LCT %in% c('Shrub', 'Bare', 'MossLichen')) %>% group_by(sample_id) %>% summarise(sum(pred))
-    
+      mean( xgb_secondary_sums %>% select(`sum(pred)`) %>% pull(.) )
+      
   # Ulmus stuff
     rec_ulmus = abund_plot_dat_long %>% filter(variable == 'ulmus')
     rec_ulmus = inner_join(rec_ulmus, intrpS_shap_dat %>% filter(taxon == 'ulmus'), by = c('sample_id', 'age', 'ordinal_age') )

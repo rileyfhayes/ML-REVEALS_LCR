@@ -1,0 +1,3 @@
+Place 2015 SCANFIv2 data in this directory (e.g. SCANFI_spsCC_balsamFir_2015_v2_20260119.tif, etc.). 
+
+SCANFIv2 data may be obtained from: https://doi.org/10.23687/07653869-f303-46c2-a04e-9ab479b73cbf

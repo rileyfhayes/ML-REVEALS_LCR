@@ -1,0 +1,14 @@
+Place fractional cover data for year 2017 from CGLS-LC100 in this directory. These include the following nine files:
+
+* PROBAV_LC100_global_v3.0.1_2016-conso_Bare-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_BuiltUp-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_Crops-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_Grass-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_MossLichen-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_PermanentWater-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_Shrub-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_Snow-CoverFraction-layer_EPSG-4326.tif
+* PROBAV_LC100_global_v3.0.1_2016-conso_Tree-CoverFraction-layer_EPSG-4326.tif
+
+CGLS-LC100 data may be obtained from: https://doi.org/10.2909/c6377c6e-76cc-4d03-8330-628a03693042
+

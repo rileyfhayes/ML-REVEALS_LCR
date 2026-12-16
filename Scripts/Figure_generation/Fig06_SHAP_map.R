@@ -32,7 +32,7 @@
   curr_font_size = 12
   
 # TOGGLE: create one or many plots?
-  focal_plot = FALSE
+  focal_plot = TRUE
   
   if(focal_plot == TRUE){
     focalTax = 'picea'
@@ -43,7 +43,7 @@
   }
   
 # path for outputs
-  plot_out_path = './Plots/Paper0_plots/Figure6_Picea_SHAPMap/'   
+  plot_out_path = './'   
   
 # map limits, formatted as c(xmin, xmax, ymin, ymax)
   NA_lim = c(-3513000, 3014000, -1656000, 4433000)
@@ -78,7 +78,7 @@
   
 # read ML outputs
   xgb_CV_vld_site_df_all = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'vld_site')) )
-  shaps = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'SHAP')) )
+  shaps = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'fitmodel_SHAP_')) )
   
   # 10/07/2026 update: rename cover codes for plotting
     clean_covr_types = c('Bare', 'Herbaceous', 'MossLichen', 'Shrub', 'Evergreen', 'Summergreen')

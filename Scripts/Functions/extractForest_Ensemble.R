@@ -12,7 +12,7 @@ extractForest_Ensemble = function(buff, geojson_in){
 ### --------------------- 1. Read in spatial polygons ---------------------- ###
 # create a list of geojsons matching cover products
   poly = lapply( c(1:length(list.files(geojson_in, pattern = '\\.'))), function(gj){
-    fil = paste0(geojson_in, '/', list.files(geojson_in)[gj]);
+    fil = paste0(geojson_in, list.files(geojson_in)[gj]);
     fil_contnt = readChar(fil,
                           nchars = file.info(fil)$size);
     return(fil_contnt)})

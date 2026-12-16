@@ -125,7 +125,7 @@
       labs(title = 'Pollen data BEFORE spatial filter')
     
     # Mexico
-      Mexico_poly_path = paste0(geojson_in, '/inactive/', list.files(paste0(geojson_in, '/inactive/'), pattern = 'MEX'))
+      Mexico_poly_path = paste0(geojson_in, 'Mexico/', list.files(paste0(geojson_in, 'Mexico/'), pattern = 'MEX'))
       Mexico_poly_contnt = readChar(Mexico_poly_path, nchars = file.info(Mexico_poly_path)$size)
       Mexico_poly_vect = terra::vect(Mexico_poly_contnt)
       

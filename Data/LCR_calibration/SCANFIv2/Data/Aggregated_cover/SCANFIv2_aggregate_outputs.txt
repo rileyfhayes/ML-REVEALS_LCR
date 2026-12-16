@@ -1,0 +1,1 @@
+After mean rasters are calculated from SCANFIv2 data, SCANFIv2_data_aggregator.R will write the resulting aggregate rasters to this directory.

@@ -1,0 +1,1 @@
+After mean rasters are calculated from CGLS-LC100 data, Copernicus_data_aggregator.R will write the resulting aggregate rasters to this directory.

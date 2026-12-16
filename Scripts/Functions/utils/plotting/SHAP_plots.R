@@ -1,4 +1,4 @@
-# some functions to make plots of SHAP scores for ML land cover model
+# some functions to make plots of SHAP values for ML land cover model
 # all these are expect a Shapley$results object from iml package as input
 
 # shap_list is a list of Shapley$results, with one item per CV fold
@@ -40,7 +40,7 @@ if(is.null(curr_cvr) == FALSE){
               scale_color_viridis_c(option = 'inferno') +
               geom_vline(xintercept = 0) +
               ylab('taxon') +
-              xlab('SHAP score (prediction modification relative to mean)') +
+              xlab('SHAP value (prediction modification relative to mean)') +
               labs(title = paste0('Taxon impact on predictions, cover class: ', curr_cvr)) +
               theme(panel.background = element_rect(fill = 'grey80')) 
   return(out_plot)
@@ -79,7 +79,7 @@ plts = rep(list(NA), length(cvrs))
                   scale_color_viridis_c(option = 'inferno') +
                   geom_vline(xintercept = 0) +
                   ylab('taxon') +
-                  xlab('SHAP score') +
+                  xlab('SHAP value') +
                   labs(title = paste0(cvrs[cc]),
                        color = paste0('log', '\n', 'relative', '\n', 'abundance')) +
                   theme(panel.background = element_rect(fill = 'gray80')) 
@@ -89,7 +89,7 @@ plts = rep(list(NA), length(cvrs))
   }  
 }
 
-# here's a function to make a dependence plot between abundance of a pollen type and its SHAP scores
+# here's a function to make a dependence plot between abundance of a pollen type and its SHAP values
 # you can enter another taxon name to color points by abundance of that taxon - useful for evaluating interactions
 SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_txn = NULL, point_alpha = 1){
 # set up for plotting
@@ -117,7 +117,7 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
         plts[[cc]] = ggplot(curr_dep_df, aes(y = phi, x = feature.value)) +
           geom_point(alpha = point_alpha) +
           geom_hline(yintercept = 0) +
-          ylab('SHAP score') +
+          ylab('SHAP value') +
           xlab('Abundance') +
           labs(title = paste0(cvrs[cc])) +
           theme(panel.background = element_rect(fill = 'gray80')) 
@@ -125,7 +125,7 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
       
       focal_txn_titl = stringr::str_to_title(focal_txn)
       nCol = floor(sqrt( length(cvrs) ))
-      do.call('grid.arrange', c(plts, ncol = nCol, top = paste0(focal_txn_titl, ' abundance vs. SHAP score') ))
+      do.call('grid.arrange', c(plts, ncol = nCol, top = paste0(focal_txn_titl, ' abundance vs. SHAP value') ))
   
     }
   
@@ -142,7 +142,7 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
           geom_point(alpha = point_alpha) +
           scale_color_viridis_c(option = 'plasma') +
           geom_hline(yintercept = 0) +
-          ylab('SHAP score') +
+          ylab('SHAP value') +
           xlab('Abundance') +
           labs(title = paste0(cvrs[cc]),
                color = paste0('Log(', '\n', intr_txn, '\n', 'abundance)')) +
@@ -151,7 +151,7 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
       
       focal_txn_titl = stringr::str_to_title(focal_txn)
       nCol = floor(sqrt( length(cvrs) ))
-      do.call('grid.arrange', c(plts, ncol = nCol, top = paste0(focal_txn_titl, ' abundance vs. SHAP score') ))
+      do.call('grid.arrange', c(plts, ncol = nCol, top = paste0(focal_txn_titl, ' abundance vs. SHAP value') ))
     }
 }
 
@@ -228,7 +228,7 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
       focal_cvr_title = 'Summergreen'
     }
     
-    # first plot w/ colors as SHAP score
+    # first plot w/ colors as SHAP value
     scal_bound = max(c(abs(min(spatial_shap_vect_proj$phi)), abs(max(spatial_shap_vect_proj$phi)) ))
     scal_limit = c(-scal_bound, scal_bound)
     
@@ -237,10 +237,10 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
                                                          size = abs(spatial_shap_vect_proj$phi)),
                       alpha = alph) +
       scale_color_continuous(palette = 'BrBG', limits = scal_limit) +
-      labs(title = paste0(focal_txn_titl, ' SHAP score for ', focal_cvr),
-           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP score for ', focal_cvr_title),
-           size = paste0('abs(SHAP', '\n', 'score)'),
-           color = paste0('SHAP', '\n', 'score'))
+      labs(title = paste0(focal_txn_titl, ' SHAP value for ', focal_cvr),
+           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP value for ', focal_cvr_title),
+           size = paste0('abs(SHAP', '\n', 'value)'),
+           color = paste0('SHAP', '\n', 'value'))
     
     
     # second plot w/ colors as taxon abundance  
@@ -251,8 +251,8 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
       scale_color_viridis_c(option = 'inferno') +
       {if(singletons == 1) scale_color_viridis_c(option = 'inferno', limits = c(singleton_min, max(log(spatial_shap_vect_proj$feature.value))) )} +
       labs(title = paste0(focal_txn_titl, ' abundance'),
-           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP score for ', focal_cvr_title),
-           size = paste0('abs(SHAP', '\n', 'score)'),
+           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP value for ', focal_cvr_title),
+           size = paste0('abs(SHAP', '\n', 'value)'),
            color = paste0('log abundance'))
     
     
@@ -263,8 +263,8 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
                       alpha = alph) +
       scale_color_viridis_c() +
       labs(title = paste0('Predicted ', focal_cvr, ' cover'),
-           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP score for ', focal_cvr_title),
-           size = paste0('abs(SHAP', '\n', 'score)'),
+           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP value for ', focal_cvr_title),
+           size = paste0('abs(SHAP', '\n', 'value)'),
            color = paste0('Cover', '\n', 'fraction'))
     
     # fourth plot w/ colors as cover prediction error
@@ -274,8 +274,8 @@ SHAP_depend = function(shap_list, covr_fram, focal_txn, curr_cvr = NULL, intr_tx
                       alpha = alph) +
       scale_color_continuous(palette = 'Reds') +
       labs(title = paste0(focal_cvr, ' prediction error'),
-           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP score for ', focal_cvr_title),
-           size = paste0('abs(SHAP', '\n', 'score)'),
+           subtitle = paste0('Points sized by ', focal_txn_titl, ' SHAP value for ', focal_cvr_title),
+           size = paste0('abs(SHAP', '\n', 'value)'),
            color = paste0('Prediction', '\n', 'error'))
     
     # return plots

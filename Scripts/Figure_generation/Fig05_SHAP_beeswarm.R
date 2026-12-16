@@ -107,7 +107,7 @@
   xgb_CV_vld_site_df_all = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'vld_site')) )
   xgb_CV_err = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'xgb_CV_err_[0-9]+')) ) # + matches one or more of preceding
   xgb_CV_err_perCvr = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'xgb_CV_err_perCvr')) )
-  shaps = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'SHAP')) )
+  shaps = readRDS(paste0('./Data/ML_outputs/', list.files('./Data/ML_outputs/', pattern = 'fitmodel_SHAP_')) )
  
 # SHAP plots - might need to adjust beeswarm plot 
   bees = SHAP_beeswarm(shap_list = shaps, covr_fram = covr_dat, global_color = TRUE,
@@ -131,11 +131,11 @@
   bees_shrub = bees[[4]] + labs(title = 'Shrubs') +
     theme(axis.title.y = element_blank(),
           axis.title.x = element_blank())
-  bees_ets = bees[[5]] + labs(title = 'Evergreen') + xlab('SHAP score') +
+  bees_ets = bees[[5]] + labs(title = 'Evergreen') + xlab('SHAP value') +
     theme(axis.title.y = element_blank(),
           legend.position = 'none',
           text = element_text(family = curr_font, size = curr_font_size))
-  bees_sts = bees[[6]] + labs(title = 'Summergreen') + xlab('SHAP score') +
+  bees_sts = bees[[6]] + labs(title = 'Summergreen') + xlab('SHAP value') +
     theme(axis.title.y = element_blank(),
           legend.position = 'none',
           text = element_text(family = curr_font, size = curr_font_size))

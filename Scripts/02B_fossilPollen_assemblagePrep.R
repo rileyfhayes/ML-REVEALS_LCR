@@ -9,13 +9,13 @@
 # save new fossil pollen data?
   save_pol = TRUE
   
-# save downloaded taxa to .csv?
+# save downloaded taxa to .csv? (good for creating new harmonization table)
   tax_csv = FALSE
   
 # aggregate samples into temporal bins?
   timeBin_agg = FALSE
 
-# read data prepared with fossilPol
+  # read data prepared with fossilPol
   # note: because these data were prepared with fossilpol rather than neotoma2 R package, they differ structurally from the surface pollen data 
   # e.g. depositional environments have already been associated with records, and samples have associated age estimates 
   # so, this script adopts a somewhat different form compared to the other assemblagePrep script
@@ -37,7 +37,7 @@
     
     # filter to only include sample ages corresponding to assemblages you've kept (e.g. those with count above minimum)
     # recall: this is necessary because data assembly of predicted ages gets exported by fossilpol BEFORE main filtering stage
-      levels_reject = levels_df[!(levels_df$sample_id %in% all_pol_counts$sample_id),] #  record what gets rejected
+      levels_reject = levels_df[!(levels_df$sample_id %in% all_pol_counts$sample_id),] # let's first keep a record of what gets rejected
       levels_df = levels_df[levels_df$sample_id %in% all_pol_counts$sample_id,]
     
     
@@ -55,8 +55,9 @@
       # check if any taxon names contain a period, and if so, replace with underscore
       # occasionally a period may be used to represent a two-genus designation
         pol_counts = lapply(pol_counts, function(yuo){ colnames(yuo) = gsub('\\.', '_', colnames(yuo)); return(yuo) })
+        #pol_params$species = gsub('\\.', '_', pol_params$species)
         colnames(all_pol_counts) = gsub('\\.', '_', colnames(all_pol_counts))
-   
+      
       # check for NAs
       anyNA(pol_counts)
       
@@ -65,7 +66,7 @@
       
       pol_counts_scaled = lapply(pol_counts_noNA, function(jh){ scald = (jh %>% select(!c(sample_id))   / rowSums(jh %>% select(!c(sample_id))));
                                                                 out_scald = cbind(sample_id = jh %>% select(sample_id), scald); return(out_scald)})
-      
+
     # aggregate samples into time bins, if desired
       if(timeBin_agg == TRUE){
         time_bins = c(-76, 50, 200, 500, seq(1000, 22000, by = 1000))
@@ -81,11 +82,12 @@
         count_bin = lapply(count_bin, function(m) { m[ , c('bin', colnames(m)[colnames(m) %in% taxa])] } )
       
       # aggregate samples within time bins (i.e. colSum on time bin)
+      # structure here is that lapply applies function(r), the ddply call containing colSums-by-bin function(s), to each element of count_bin
         count_bin_agg = lapply(count_bin, function(r){
           ddply(r, c('bin'), function(s){
             colSums(s[,colnames(s)[colnames(s) %in% taxa]]) })
                                                     })
-      # you should also create new metadata df that drops sample_id and replaces exact ages with bin ages
+      # create new metadata df that drops sample_id and replaces exact ages with bin ages
         metadata_noSample = distinct(metadata_by_sample[,!(colnames(metadata_by_sample) %in% c('age','sample_id'))]) 
         metadata_noSample$age = time_bins[metadata_noSample$bin]
       }

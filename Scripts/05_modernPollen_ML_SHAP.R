@@ -9,6 +9,7 @@
 
 # Load configuration
   source('./Scripts/00_modernPollen_config.R')  
+  source('./Scripts/Functions/utils/XGB_covrScale.R')
 
 # set seed
   set.seed(9006)
@@ -46,7 +47,7 @@
   X = pol_dat[,!c('long', 'lat'), with = FALSE]
   y = covr_dat[,!c('long', 'lat'), with = FALSE]
   
-# set up parallel computing for SHAP calculations during CV
+# set up parallel computing for SHAP calculations
   if(calculate_SHAP == TRUE){
     n.cores = parallel::detectCores() - 1
     my.cluster = parallel::makeCluster(n.cores, type = "PSOCK", outfile = 'parallog.txt')
@@ -64,13 +65,30 @@
 # calculate SHAP values
    if(calculate_SHAP == TRUE){
   # this is using package iml
-    predictor = Predictor$new(XGB_model_final,
-                              data = as.data.frame(X),
-                                 y = as.data.frame(y))
+     
+     #hmm, try defining this inside parallel oop instead
+    #predictor = Predictor$new(XGB_model_final,
+     #                         data = as.data.frame(X),
+      #                           y = as.data.frame(y),
+       #           predict.function = function(model, newdata){
+        #                                        preds = predict(model, newdata)
+         #                                       preds_rs = t(apply(preds, MARGIN = 1, XGB_covrScale))
+          #                           return( preds_rs ) })
+    
     shap_len = nrow(X) 
   
   # sample.size = 1000 appears to yield convergent results across independent repeats of calculation
-    shap_out = foreach(io = 1:shap_len ) %dopar% {
+    shap_out = foreach(io = 1:shap_len, .packages = 'iml') %dopar% {
+                set.seed(9006) # set seed within each worker
+      
+                predictor = iml::Predictor$new(XGB_model_final,
+                                            data = as.data.frame(X),
+                                               y = as.data.frame(y),
+                                predict.function = function(model, newdata){
+                                                              preds = predict(model, newdata)
+                                                              preds_rs = t(apply(preds, MARGIN = 1, XGB_covrScale))
+                                                        return( preds_rs ) })
+      
                  shapley_io = iml::Shapley$new(predictor, x.interest = as.data.frame(X[io,]), sample.size = 1000)
             
                  long_lat = pol_dat[,c('long', 'lat')][io]

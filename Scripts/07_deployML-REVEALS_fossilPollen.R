@@ -69,7 +69,6 @@
       curr_pred_rs = t(apply(curr_pred, MARGIN = 1, XGB_covrScale)) # rescale predictions
       
       match_age = left_join((fpol_ML_counts[[yu]] %>% select(sample_id)), fpol_ages %>% select(sample_id, depth, age, upper, lower), by = 'sample_id')
-      #match_meta = left_join((fpol_ML_counts[[yu]] %>% select(sample_id)), fpol_metadata) #hmm, may not actually want to join this now
       match_age = left_join(match_age, fpol_metadata, by = 'sample_id' )
       
       curr_pred_out = cbind(match_age, curr_pred_rs)

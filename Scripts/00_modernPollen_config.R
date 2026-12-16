@@ -76,7 +76,7 @@
   lat_max = 90
   
 # directory for GEOJSON files defining non-manual area of interest
-  geojson_in = './Data/Surface_pollen/geojson'
+  geojson_in = './Data/Surface_pollen/geojson/'
   
 # input for North American political boundaries
   in_path_politic = paste0('./Data/plot_elements/', list.files('./Data/plot_elements/', pattern = 'lat_long'))    
