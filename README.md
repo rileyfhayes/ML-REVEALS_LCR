@@ -10,4 +10,4 @@ Land cover data:
 * CGLS-LC100: https://doi.org/10.2909/c6377c6e-76cc-4d03-8330-628a03693042
 * SCANFIv2: https://doi.org/10.23687/07653869-f303-46c2-a04e-9ab479b73cbf
 * TreeMap: https://www.fs.usda.gov/rds/archive/catalog/RDS-2025-0031
-* US Forest Atlas FIA Forest Type Groups All Alaska: https://data-usfs.hub.arcgis.com/datasets/us-forest-atlas-fia-forest-type-* groups-all-alaska-image-service/about
+* US Forest Atlas FIA Forest Type Groups All Alaska: https://data-usfs.hub.arcgis.com/datasets/us-forest-atlas-fia-forest-type-groups-all-alaska-image-service/about
